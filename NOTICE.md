@@ -8,7 +8,7 @@ In-house talent and HR teams may use and adapt this for hiring at their own orga
 
 ## What needs permission
 
-Selling this material, or using it in paid recruiting, staffing or consulting services, needs my written permission. Contact: LinkedIn (https://www.linkedin.com/in/hamzajamal05/).
+Selling this material, or using it in paid recruiting, staffing or consulting services, needs my written permission. Contact: https://www.linkedin.com/in/hamzajamal05/
 
 ## How to credit
 

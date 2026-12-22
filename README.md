@@ -61,9 +61,15 @@ Heads of Talent, TA managers, recruiters and founders who do their own hiring. I
 
 ## About me
 
-I'm Hamza Jamal, a recruiting leader based in Dubai. I've led recruiting at Verity Growth Partners and, before that, at Verity Search Partners, managing two internal recruiters and around ten external recruiters embedded with client teams.
+I'm Hamza Jamal, Head of Operations (Recruiting) at Verity Growth Partners, based in Dubai, with recruiting experience across the US, UAE, Europe and Pakistan.
 
-I've personally owned around 30–35 hires and handle 20–30 high-impact roles a year, mostly in sales and go-to-market, GTM engineering, data and analytics, and technical roles, for companies in the US and elsewhere. I build my own sourcing and screening workflows with tools like Clay, Apollo, LinkedIn Recruiter, n8n and Claude.
+I own and handle high-impact roles, end to end, in:
+- Sales and GTM (account executives, SDRs, RevOps) and GTM engineering
+- Software engineering and data analytics
+- Civil/MEP engineering and construction project management
+- G&A and operations (corporate controllers and regional operations managers)
+
+I build my own sourcing and screening workflows with tools like Clay, Apollo, LinkedIn Recruiter, n8n and Claude.
 
 This repo is the system I use and keep improving. If you're building or fixing a TA function and want to compare notes, I'd like to hear from you.
 
@@ -77,7 +83,7 @@ Tried something from here? Tell me what worked, what didn't and what you changed
 
 Licensed under [Creative Commons Attribution-NonCommercial 4.0](LICENSE) (CC BY-NC 4.0), with an extra permission for in-house teams set out in [NOTICE.md](NOTICE.md).
 
-**In-house talent and HR teams may use and adapt this for hiring at their own organisation, with credit.** Selling it, or using it in paid recruiting or consulting services, needs my written permission: LinkedIn (https://www.linkedin.com/in/hamzajamal05/).
+**In-house talent and HR teams may use and adapt this for hiring at their own organisation, with credit.** Selling it, or using it in paid recruiting or consulting services, needs my written permission. Contact me on LinkedIn: https://www.linkedin.com/in/hamzajamal05/
 
 If you reference this work: Hamza Jamal, *Talent Acquisition OS* (2026), https://github.com/jamalbe05/talent-acquisition-os
 
