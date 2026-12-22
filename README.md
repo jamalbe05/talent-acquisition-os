@@ -1,5 +1,7 @@
 # Talent Acquisition OS
 
+![Talent Acquisition OS: an evidence-led system for hiring, from workforce plan to quality of hire](assets/social-preview.png)
+
 This is how I run talent acquisition, written down so you can use it in your own team.
 
 It covers the whole job, from deciding whether a role should exist to checking, six months later, whether the person we hired is doing the work we hired them for. Each part explains what to do, why it matters, the questions to ask, the templates to use and the tools that help. There are also Claude skills for the steps where AI saves real time.
@@ -16,7 +18,10 @@ I built it around one idea: **hire on evidence, not on proxies.** Years of exper
 
 ## Research and legal notes
 
-Where I cite research, I name it so you can read it yourself. Nothing here is legal advice; where a law is mentioned, check it with your own counsel for your locations.
+- Where I cite research, I name it so you can read it yourself.
+- Nothing here is legal advice. Laws on hiring, pay transparency and AI change often; check the rules where you hire with qualified counsel.
+- Tools are named as examples of what can help. I'm not affiliated with, or paid by, any of them.
+- Examples are illustrative. The case study has every identifying detail removed.
 
 ## The process on one page
 
@@ -49,3 +54,27 @@ Also in the repo:
 ## Who this is for
 
 Heads of Talent, TA managers, recruiters and founders who do their own hiring. It's written for in-house teams, but agency recruiters will find most of it useful too, especially the intake, calibration and evidence modules.
+
+## About me
+
+I'm Hamza Jamal, a recruiting leader based in Dubai. I've led recruiting at Verity Growth Partners and, before that, at Verity Search Partners, managing two internal recruiters and around ten external recruiters embedded with client teams.
+
+I've personally owned around 30–35 hires and handle 20–30 high-impact roles a year, mostly in sales and go-to-market, GTM engineering, data and analytics, and technical roles, for companies in the US and elsewhere. I build my own sourcing and screening workflows with tools like Clay, Apollo, LinkedIn Recruiter, n8n and Claude.
+
+This repo is the system I use and keep improving. If you're building or fixing a TA function and want to compare notes, I'd like to hear from you.
+
+- LinkedIn: https://www.linkedin.com/in/hamzajamal05/
+
+## Feedback
+
+Tried something from here? Tell me what worked, what didn't and what you changed. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Using this work
+
+Licensed under [Creative Commons Attribution-NonCommercial 4.0](LICENSE) (CC BY-NC 4.0), with an extra permission for in-house teams set out in [NOTICE.md](NOTICE.md).
+
+**In-house talent and HR teams may use and adapt this for hiring at their own organisation, with credit.** Selling it, or using it in paid recruiting or consulting services, needs my written permission: LinkedIn (https://www.linkedin.com/in/hamzajamal05/).
+
+If you reference this work: Hamza Jamal, *Talent Acquisition OS* (2026), https://github.com/jamalbe05/talent-acquisition-os
+
+Version history: [CHANGELOG.md](CHANGELOG.md).
