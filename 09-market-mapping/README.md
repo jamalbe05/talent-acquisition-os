@@ -13,6 +13,8 @@ Most teams skip this and go straight to a title search. A big LinkedIn result co
 
 Templates: `templates/market-map.md`. Skills: `skills/feeder-company-mapper/`, `skills/talent-signal-sourcing/`.
 
+In a field you don't know well, do module 27 first. It gives you the specialisms, titles and vocabulary this module relies on.
+
 ## Step 1: Start from companies, not titles
 
 Work out which companies employ people who do this work, using the role context file (module 06):

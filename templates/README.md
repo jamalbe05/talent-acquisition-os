@@ -4,6 +4,7 @@ Copy these into your own documents, sheets or ATS and adapt them. Each one is ex
 
 | Template | Used in |
 |---|---|
+| [30-day onboarding plan](onboarding-plan.md) | 22-onboarding-and-first-90-days  |
 | [Agency playbook](agency-playbook.md) | 26-ta-team-operating-rhythm  |
 | [AI tool review and trial](ai-tool-review.md) | 25-ai-governance-and-compliance  |
 | [AI use in our hiring: candidate policy](ai-use-policy.md) | 25-ai-governance-and-compliance  |
@@ -13,12 +14,13 @@ Copy these into your own documents, sheets or ATS and adapt them. Each one is ex
 | [Close plan](close-plan.md) | 21-offer-and-close  |
 | [Company hiring bar](company-hiring-bar.md) | 01-company-hiring-bar  |
 | [Debrief decision note (one page)](debrief-decision-note.md) | 18-debrief-and-decision  |
-| [Monthly development conversation](development-conversation.md) | 24-retention-and-career-growth  |
+| [Demand-to-roles map](demand-to-roles-map.md) | 27-industry-and-role-mapping  |
 | [Evidence card (one per candidate)](evidence-card.md) | 13-evidence-screening-and-ranking  |
 | [EVP worksheet](evp-worksheet.md) | 04-employer-value-proposition  |
 | [Headcount request](headcount-request.md) | 02-workforce-and-capacity-planning  |
 | [Hiring manager agreement](hiring-manager-agreement.md) | 26-ta-team-operating-rhythm  |
 | [Hiring sprint plan](hiring-sprint.md) | 08-channel-mix-and-hiring-sprint  |
+| [Industry and role map](industry-role-map.md) | 27-industry-and-role-mapping  |
 | [Intake guide](intake-guide.md) | 06-intake-and-role-brief  |
 | [Integrity check](integrity-check.md) | 14-candidate-integrity-and-fraud  |
 | [Internal mobility policy (two pages)](internal-mobility-policy.md) | 12-internal-mobility-and-referrals  |
@@ -28,8 +30,8 @@ Copy these into your own documents, sheets or ATS and adapt them. Each one is ex
 | [Investment case](investment-case.md) | 03-ta-budget-and-business-case  |
 | [Job description and job posting](job-description.md) | 05-job-descriptions-that-work  |
 | [Market map](market-map.md) | 09-market-mapping  |
+| [Monthly development conversation](development-conversation.md) | 24-retention-and-career-growth  |
 | [Offer check](offer-check.md) | 21-offer-and-close  |
-| [30-day onboarding plan](onboarding-plan.md) | 22-onboarding-and-first-90-days  |
 | [Outreach sequence](outreach-sequence.md) | 19-outreach-and-engagement  |
 | [Pre-start handover brief](pre-start-brief.md) | 22-onboarding-and-first-90-days  |
 | [Quality-of-hire tracker](quality-of-hire-tracker.md) | 23-quality-of-hire-and-ta-metrics  |

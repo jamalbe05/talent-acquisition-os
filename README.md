@@ -35,14 +35,14 @@ See [HOW-TO-USE-WITH-ANY-AI.md](HOW-TO-USE-WITH-ANY-AI.md) for Claude, ChatGPT/C
 | **Plan** | `01-company-hiring-bar` · `02-workforce-and-capacity-planning` · `03-ta-budget-and-business-case` | Should we hire, who, when, and can my team deliver it? |
 | **Attract** | `04-employer-value-proposition` · `05-job-descriptions-that-work` | Why would the right person want this job? |
 | **Define** | `06-intake-and-role-brief` · `07-hiring-manager-calibration` · `08-channel-mix-and-hiring-sprint` | What exactly are we looking for, and how will we find them in time? |
-| **Find** | `09-market-mapping` · `10-sourcing-and-search` · `11-talent-pools-and-rediscovery` · `12-internal-mobility-and-referrals` | Where are these people, including the ones nobody else is messaging? |
+| **Find** | `27-industry-and-role-mapping` (start here in an unfamiliar field) · `09-market-mapping` · `10-sourcing-and-search` · `11-talent-pools-and-rediscovery` · `12-internal-mobility-and-referrals` | Where are these people, including the ones nobody else is messaging? |
 | **Assess** | `13-evidence-screening-and-ranking` · `14-candidate-integrity-and-fraud` · `15-screening-calls` · `16-structured-interviews-and-assessments` · `17-interviewer-training-and-calibration` · `18-debrief-and-decision` | Can they do the job, and how do we know? |
 | **Hire** | `19-outreach-and-engagement` · `20-candidate-experience` · `21-offer-and-close` | How do we reach them, treat them well, and get a yes? |
 | **Grow and govern** | `22-onboarding-and-first-90-days` · `23-quality-of-hire-and-ta-metrics` · `24-retention-and-career-growth` · `25-ai-governance-and-compliance` · `26-ta-team-operating-rhythm` | Did the hire work, is the process fair, and is the TA team set up to keep doing this? |
 
 Also in the repo:
-- [`skills/`](skills/README.md): 45 Claude skills, one per job (for example `intake-to-role-brief`, `evidence-screener`, `debrief-decision-memo`).
-- [`templates/`](templates/README.md): 45 templates: intake guide, role brief, scorecard, interviewer brief, rejection messages, offer check, quality-of-hire tracker and more.
+- [`skills/`](skills/README.md): 47 Claude skills, one per job (for example `intake-to-role-brief`, `evidence-screener`, `debrief-decision-memo`).
+- [`templates/`](templates/README.md): 47 templates: intake guide, role brief, scorecard, interviewer brief, rejection messages, offer check, quality-of-hire tracker and more.
 - [`case-studies/`](case-studies/financial-services-gtm-recruiter-search/README.md): a worked example from a real search, with every identifying detail removed.
 
 ## The rules that run through every module

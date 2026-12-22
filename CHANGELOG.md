@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2 · December 2026
+- New module 27, Industry and role mapping: specialisms, title ladders, field vocabulary, employers by size and stage, and demand mapped to roles.
+- New skills `industry-role-breakdown` and `demand-to-roles-mapper`; new templates `industry-role-map.md` and `demand-to-roles-map.md`.
+
 ## v1.1 · December 2026
 - Market mapping (09): read each company's stage; signals that a company is about to hire; how to weigh signals, including ones that lower priority. Market map template and `feeder-company-mapper` updated.
 - Sourcing (10) and `likely-to-move-score`: leadership changes above the person, recent joins and promotions count against, recency weighting, a bonus for signals close together.
