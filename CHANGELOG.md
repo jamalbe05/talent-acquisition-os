@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.3 · December 2026
+- New: `FIRST-90-DAYS-AS-HEAD-OF-TA.md`, and an "If you're hiring a TA leader: start here" section on the front page.
+
 ## v1.2 · December 2026
 - New module 27, Industry and role mapping: specialisms, title ladders, field vocabulary, employers by size and stage, and demand mapped to roles.
 - New skills `industry-role-breakdown` and `demand-to-roles-mapper`; new templates `industry-role-map.md` and `demand-to-roles-map.md`.

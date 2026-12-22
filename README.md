@@ -8,6 +8,14 @@ It covers the whole job, from deciding whether a role should exist to checking, 
 
 I built it around one idea: **hire on evidence, not on proxies.** Years of experience, job titles, school names and "has worked at a big brand" feel safe, but they tell you very little about whether someone can do this job. What someone has actually done, and can explain in detail when you ask, tells you a lot more. Most of what follows is about collecting that evidence early, testing it once properly, and keeping people, not tools, accountable for the decision.
 
+## If you're hiring a TA leader: start here
+
+Short on time? These show how I lead a TA function:
+1. [My first 90 days as Head of TA](FIRST-90-DAYS-AS-HEAD-OF-TA.md): what I'd do in a new role, and what leadership gets at days 30, 60 and 90.
+2. [Company hiring bar](01-company-hiring-bar/README.md): how I get leadership to agree what a good hire looks like before anyone is interviewed.
+3. [Quality of hire and TA metrics](23-quality-of-hire-and-ta-metrics/README.md): how I prove hiring is working, not just fast.
+4. [AI governance and compliance](25-ai-governance-and-compliance/README.md): how I use AI in hiring safely, fairly and within the law.
+
 ## How to use this with your AI assistant
 
 See [HOW-TO-USE-WITH-ANY-AI.md](HOW-TO-USE-WITH-ANY-AI.md) for Claude, ChatGPT/Codex, Gemini, Grok and others.
