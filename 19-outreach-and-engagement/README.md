@@ -57,7 +57,9 @@ Plan **three to seven touches over about two weeks.** Fewer for very senior peop
 | 5 | Day 10–12 | The quick multiple-choice close |
 | Last | Day 12–14 | A graceful goodbye that leaves the door open, and asks: "No problem if now's not right. Is there someone you've worked with who'd be brilliant in this role?" |
 
-Keep the gaps short (a few days, never more than about a week early on). Stop after your last touch. If they said "not now", move them to the talent pool with a date to get back in touch (module 11). If they never replied, don't recycle them later with a different role as if it were fresh.
+Keep the gaps short (a few days, never more than about a week early on). For someone who clearly fits but isn't ready, a good alternative last question is: "What would a role need to offer for you to say yes in the next few months: scope, pay, sector or flexibility?" Their answer goes in the talent pool notes (module 11).
+
+Stop after your last touch. If they said "not now", move them to the talent pool with a date to get back in touch (module 11). If they never replied, don't recycle them later with a different role as if it were fresh.
 
 If you send at volume, try two or three versions of your first and middle messages and keep the one that works.
 

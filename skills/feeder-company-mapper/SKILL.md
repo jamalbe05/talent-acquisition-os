@@ -15,10 +15,11 @@ If web search isn't available, build the map from the user's inputs and your gen
 <instructions>
 1. List target companies in six groups: direct competitors; one size bigger (people may want more scope); one size smaller (people may want more structure); adjacent industries (same work, different customer); companies like the employers of the user's best past hires; and, for go-to-market roles, companies that sell to or hire for the same kind of buyer.
 2. For each company, note in a sentence what would make this role appealing to someone working there.
-3. Put each in a tier: Tier 1 (source first), Tier 2 (next), Tier 3 (worth a look).
-4. For each company, look for one public signal from roughly the last six months: funding or a failed raise, layoffs or a restructure, new leadership, an acquisition, an office closing or return-to-office change, or a strategy shift. Give the date and the link. No link means no signal. Never invent a fact about a company.
-5. Flag any skew: is the list tilted towards one size, region or type of company? Suggest how to fill the gap.
-6. Remind the user that signals are for deciding priority and timing, and should never be mentioned in outreach.
+3. Note each company's likely stage (founder-led, early growth, professionalising or scaling), judged from more than headcount: founder involvement, leadership layer, whether there's an in-house recruiter, number of offices. Mark it "to verify" if you're unsure. Use the stage in the "why they'd care" line.
+4. Put each in a tier: Tier 1 (source first), Tier 2 (next), Tier 3 (worth a look).
+5. For each company, look for one public signal from roughly the last six months: funding or a failed raise, layoffs or a restructure, new leadership, an acquisition, an office closing or return-to-office change, a strategy shift, a large contract or funding award, a new office or division, or a new director who'll build a team. Say whether it raises or lowers priority (a role just filled or a hiring freeze lowers it). Give the date and the link. No link means no signal. Never invent a fact about a company.
+6. Flag any skew: is the list tilted towards one size, region or type of company? Suggest how to fill the gap.
+7. Remind the user that signals are for deciding priority and timing, and should never be mentioned in outreach.
 </instructions>
 
 <output_format>

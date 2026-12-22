@@ -27,6 +27,24 @@ Put them in tiers: **Tier 1** (source first, with a one-line reason each), **Tie
 
 Use more than one company database. No single database covers every company. Check whether your list is skewed towards one size, region or type of company because of where the data came from, and fill the gaps deliberately.
 
+### Read each company's stage
+
+The same event means different things at different companies. Before you rank the list, note roughly what stage each company is at. Use more than headcount: look at how much still depends on the founder, whether there's a leadership team, whether there's an in-house recruiter or TA team, and how many offices or markets it covers.
+
+| Stage | What it usually looks like | What it means for hiring |
+|---|---|---|
+| **Founder-led** | The founder sells, does the expert work and signs everything off. No real leadership layer | Every hire is big. One departure leaves a hole. Most open to outside help, and the first senior hire or second-in-command matters most |
+| **Early growth** | First team leads appear; the founder is still in every decision; hiring is ad hoc or done by a first recruiter | Work is growing faster than the team. Mid-level and senior gaps; hires can arrive faster than the company can absorb them |
+| **Professionalising** | A leadership team is forming; departments have heads; there's a recruiting process and an ATS | Leaders and specialists. Losing a key senior person puts client relationships at risk; succession is often unsolved |
+| **Scaling** | A full leadership team, several offices or markets, workforce planning, often acquisitions | A pipeline of future leaders, niche specialists, and replacements after acquisitions. Slower decisions and a higher bar |
+
+Why it matters:
+- **For sourcing:** a strong person at a founder-led company may want more structure; a strong person at a scaling company may want more ownership. Use this in the "why someone there would care" line.
+- **For timing:** a senior departure at a small company is a crisis; at a large one it's a routine replacement. A big contract win may overwhelm a small company and barely register at a large one.
+- **For agency or search work:** smaller companies with no in-house recruiter are usually most open to outside help; larger ones have formal TA teams and slower sign-off.
+
+Old job ads are useful here. Lines like "reports to the Director of…", "mentors junior staff" or "oversees four designers" show how a team is structured, which tells you who the likely candidates and decision-makers are.
+
 ## Step 2: Add timing signals
 
 People move when something changes. For each target company, look for a public signal from roughly the last six months:
@@ -36,6 +54,20 @@ People move when something changes. For each target company, look for a public s
 - an acquisition or merger;
 - an office closing or a return-to-office change;
 - a strategy shift that makes their current role smaller.
+
+Some signals suggest a company is **about to hire**, before any job is posted:
+- a large contract, project or funding award;
+- a new office, a new market or a new division;
+- a new director or department head, who usually builds a team underneath them;
+- a promotion that leaves a gap below it (one move often sets off a chain of vacancies);
+- job ads describing a "newly created role", or a sudden rise in "urgent" or "immediate start" wording;
+- several hires or role changes at the same company in a short space of time.
+
+**Weigh signals; don't just count them.**
+- **Recent signals count more.** Something from the last few weeks matters more than something from six months ago.
+- **Two or more independent signals close together are stronger** than one on its own. A new office plus a new leader plus a contract win in the same month is a pattern; one press release isn't.
+- **Several signals of the same kind are often one story.** Ten project announcements may mean one growth push, not ten openings.
+- **Some signals lower the priority:** the role has just been filled, there's a hiring freeze, the project has finished, or a new leader hasn't settled in yet.
 
 **Every signal needs a link.** No link means no signal. Never invent a fact about a company.
 

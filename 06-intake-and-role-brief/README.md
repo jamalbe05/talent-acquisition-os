@@ -135,6 +135,8 @@ When a manager insists on industry background, separate **knowing the buyer** fr
 Then offer three lanes of candidates side by side: same-industry, strong people from adjacent industries, and people in customer-facing roles who learn fast. Score all three against the same requirements. If the manager still insists on industry background, ask which concrete outcome it predicts, and write that outcome down as the real requirement.
 
 **Also write down:**
+- **Differentiators:** the two or three things that would put one qualified candidate ahead of another (for example, experience in a demanding sector, or a related second skill a small team would value). They don't screen anyone out, but they decide who you look at first.
+- **Signs of a strong performer:** what people who do this job well tend to leave behind. For example, they've coached newer colleagues, they're the person managers hand the difficult work to, or they've written the team's templates and standards. Ask the hiring manager what their best person in this role does that others don't, and look for that evidence in profiles and interviews.
 - **Nice-to-haves.**
 - **What we'll teach:** skills we're happy to train, so nobody screens them out.
 - **Disqualifiers ("screen out if"):** the few things that end a process whatever else is true. Base them on the job, never on gaps in a career, age, background or anything unrelated to the work.
@@ -146,6 +148,7 @@ Then offer three lanes of candidates side by side: same-industry, strong people 
 - **The titles people actually use.** Open the profiles of five people already doing this job well and copy their exact words: titles, skills, domain terms. List about eight titles, including the odd ones. Some of the best people have strange titles.
 - **Skill keywords and their synonyms** (fifteen to twenty is plenty), and **every way the seniority is written** ("Senior", "Lead", "II", "Principal").
 - **Why they'd move:** what this role offers that their current one probably doesn't.
+- **A short glossary, for fields you don't know well.** List the field's main specialisms, the tools and qualifications that point to each one, and the acronyms you'll meet in profiles and job ads. It helps you sort profiles into the right specialism at a glance, ask sensible screening questions, and talk to hiring managers in their own language. Ask the hiring manager or a strong person in the role to check it.
 
 ## Step 5: Build the role context file
 

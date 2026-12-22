@@ -45,6 +45,8 @@ Hiring well is everyone's job. Leaders can't hand accountability for building st
 - Re-contact the talent pool (module 11).
 - Re-plan the next quarter with the business.
 
+**Plan the weekly numbers backwards from the hire.** Start from the hires needed this month. Using your own conversion rates, work back to how many candidates must reach the hiring manager, how many must pass the recruiter's screen, how many screens that takes, and how many people must be contacted. Track those four numbers weekly for each recruiter. When a number is short, you know which step to fix: more outreach, better targeting, or a screen that's too loose or too strict. Use your own history for the rates. Borrowed benchmarks rarely fit your roles or market. Ramp new recruiters up over their first quarter rather than expecting full numbers in month one.
+
 **Ask the operating questions** at each review:
 - What business capability has to exist after these hires?
 - What evidence would make the hiring manager confident?

@@ -5,16 +5,16 @@ Use with module 09. One per role or role family.
 **Role:** [ ] · **Location:** [ ] · **Version / date:** [ ] · **Requirements version:** v[ ]
 
 ## 1. Target companies
-| Company | Group (competitor / one size bigger / one size smaller / adjacent / like past hires' employers / right buyers) | Tier (1/2/3) | Why someone there would care | Source database |
-|---|---|---|---|---|
-| | | | | |
+| Company | Group (competitor / one size bigger / one size smaller / adjacent / like past hires' employers / right buyers) | Stage (founder-led / early growth / professionalising / scaling) | Tier (1/2/3) | Why someone there would care | Source database |
+|---|---|---|---|---|---|
+| | | | | | |
 
 **Skew check:** is the list tilted towards one size, region or type because of where the data came from? [ ] · Gaps filled: [ ]
 
 ## 2. Timing signals (last ~6 months)
-| Company | Signal (funding, layoffs, new leader, acquisition, office change, strategy shift) | Date | Link |
-|---|---|---|---|
-| | | | |
+| Company | Signal (funding, layoffs, new leader, acquisition, office change, strategy shift, contract win, new office or division, new role created) | Raises or lowers priority | Date | Link |
+|---|---|---|---|---|
+| | | | | |
 
 No link = no signal. Signals guide priority and timing; never mention them in messages.
 

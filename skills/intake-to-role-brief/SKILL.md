@@ -34,13 +34,13 @@ Work in this order:
 
 7. **Suggest additions separately.** If the manager never mentioned how the person uses AI, works without close direction, adapts to change or works across teams, list these under "Suggested additions" and mark them as suggestions, not as the manager's requirements.
 
-8. **Fill in the rest:** nice-to-haves; what we'll teach; screen-out-if disqualifiers (based on the job only, never on career gaps, age, background or anything unrelated to the work); one or two lasting skills to track after the hire; search language (about eight titles including unusual ones, skill keywords and synonyms, seniority wordings, why they'd move); location hiring rules mentioned; open questions.
+8. **Fill in the rest:** differentiators (what puts one qualified candidate ahead of another; they never screen anyone out); signs of a strong performer, only if the hiring manager described them; nice-to-haves; what we'll teach; screen-out-if disqualifiers (based on the job only, never on career gaps, age, background or anything unrelated to the work); one or two lasting skills to track after the hire; search language (about eight titles including unusual ones, skill keywords and synonyms, seniority wordings, why they'd move); location hiring rules mentioned; open questions.
 
 9. **Check your draft** against these questions before returning it: Is every must-have testable evidence? Is there anything in the brief that nobody said? Are your suggestions clearly separated from the manager's requirements? Is every gap an `[ASK: …]`?
 </instructions>
 
 <output_format>
-Return the brief using the sections of `templates/role-brief.md`, in this order: role in one line, why this role exists, outcomes, must-haves (table: must-have as evidence, proof, where tested), evidence bar, nice-to-haves, what we'll teach, lasting skills, screen out if, requirements we challenged (table), suggested additions (table), search language, hiring rules, open questions, approval note.
+Return the brief using the sections of `templates/role-brief.md`, in this order: role in one line, why this role exists, outcomes, must-haves (table: must-have as evidence, proof, where tested), evidence bar, differentiators, signs of a strong performer, nice-to-haves, what we'll teach, lasting skills, screen out if, requirements we challenged (table), suggested additions (table), search language, hiring rules, open questions, approval note.
 
 Before the brief, give a short "Coverage" list of the intake areas that weren't covered. After the brief, give the supporting quotes, one per must-have, so the recruiter can check each line against the transcript.
 

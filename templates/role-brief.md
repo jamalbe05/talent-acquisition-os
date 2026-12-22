@@ -42,6 +42,12 @@ Three to five results this person has already achieved, written as outcomes rath
 2. [ ]
 3. [ ]
 
+## Differentiators (decide who we look at first; never screen anyone out)
+- [ ]
+
+## Signs of a strong performer (what the best people in this role leave behind)
+- [ ]
+
 ## Nice-to-haves
 - [ ]
 

@@ -95,7 +95,12 @@ Not everyone who fits will move now. These signals suggest someone may be open t
 - close to a vesting date (often at the one-year mark or the four-year mark);
 - their company has had layoffs, a restructure, an acquisition or a change of leadership;
 - the manager or teammates they worked closely with have moved on;
+- the person above them was promoted or left, or a new leader has arrived and is reshaping the team;
 - an "open to work" flag (genuine, but visible to every other recruiter too).
+
+Some signals point the other way. Someone who **joined or was promoted in roughly the last six to twelve months** is usually less likely to move, however good a fit they are. Move them down the list rather than off it.
+
+Recent events count for more than old ones, and two signals together count for more than one.
 
 Use these only to decide who to contact first. Keep them separate from whether the person fits the role, and **never mention them in a message**.
 

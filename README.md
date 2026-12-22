@@ -8,6 +8,10 @@ It covers the whole job, from deciding whether a role should exist to checking, 
 
 I built it around one idea: **hire on evidence, not on proxies.** Years of experience, job titles, school names and "has worked at a big brand" feel safe, but they tell you very little about whether someone can do this job. What someone has actually done, and can explain in detail when you ask, tells you a lot more. Most of what follows is about collecting that evidence early, testing it once properly, and keeping people, not tools, accountable for the decision.
 
+## How to use this with your AI assistant
+
+See [HOW-TO-USE-WITH-ANY-AI.md](HOW-TO-USE-WITH-ANY-AI.md) for Claude, ChatGPT/Codex, Gemini, Grok and others.
+
 ## How to use this repo
 
 1. Start with the phase that hurts most. You don't need to adopt everything at once.

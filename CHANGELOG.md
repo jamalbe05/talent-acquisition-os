@@ -1,4 +1,12 @@
 # Changelog
 
+## v1.1 · December 2026
+- Market mapping (09): read each company's stage; signals that a company is about to hire; how to weigh signals, including ones that lower priority. Market map template and `feeder-company-mapper` updated.
+- Sourcing (10) and `likely-to-move-score`: leadership changes above the person, recent joins and promotions count against, recency weighting, a bonus for signals close together.
+- Intake (06): differentiators, signs of a strong performer, and a short field glossary. Role brief template and `intake-to-role-brief` updated.
+- Outreach (19): an alternative last question for people who fit but aren't ready.
+- TA rhythm (26): plan weekly numbers backwards from the hire.
+- New: `HOW-TO-USE-WITH-ANY-AI.md`, `AGENTS.md` and `CLAUDE.md` for using the skills with any AI assistant.
+
 ## v1.0 · December 2026
 First version: 26 modules, 45 templates, 45 Claude skills and one case study.
