@@ -1,6 +1,6 @@
 # Talent Acquisition OS
 
-![Talent Acquisition OS: an evidence-led system for hiring, from workforce plan to quality of hire](assets/social-preview.png)
+![Talent Acquisition OS: the recruiting system I use, step by step, from planning to growing the people you hired](assets/social-preview.png)
 
 This is how I run talent acquisition, written down so you can use it in your own team.
 
