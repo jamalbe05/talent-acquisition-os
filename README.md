@@ -2,19 +2,19 @@
 
 ![Talent Acquisition OS: the recruiting system I use, step by step, from planning to growing the people you hired](assets/social-preview.png)
 
-This is how I run talent acquisition, written down so you can use it in your own team.
+I built this from the searches I've run and the teams I've hired for. It's how I run talent acquisition, written down step by step so you can use it in your own team.
 
 It covers the whole job, from deciding whether a role should exist to checking, six months later, whether the person we hired is doing the work we hired them for. Each part explains what to do, why it matters, the questions to ask, the templates to use and the tools that help. There are also Claude skills for the steps where AI saves real time.
 
 I built it around one idea: **hire on evidence, not on proxies.** Years of experience, job titles, school names and "has worked at a big brand" feel safe, but they tell you very little about whether someone can do this job. What someone has actually done, and can explain in detail when you ask, tells you a lot more. Most of what follows is about collecting that evidence early, testing it once properly, and keeping people, not tools, accountable for the decision.
 
-## If you're hiring a TA leader: start here
+## If you're hiring: start here
 
-Short on time? These show how I lead a TA function:
-1. [My first 90 days as Head of TA](FIRST-90-DAYS-AS-HEAD-OF-TA.md): what I'd do in a new role, and what leadership gets at days 30, 60 and 90.
-2. [Company hiring bar](01-company-hiring-bar/README.md): how I get leadership to agree what a good hire looks like before anyone is interviewed.
-3. [Quality of hire and TA metrics](23-quality-of-hire-and-ta-metrics/README.md): how I prove hiring is working, not just fast.
-4. [AI governance and compliance](25-ai-governance-and-compliance/README.md): how I use AI in hiring safely, fairly and within the law.
+| Hiring a… | Read these first |
+|---|---|
+| **TA leader** | [My first 90 days as Head of TA](FIRST-90-DAYS-AS-HEAD-OF-TA.md) · [Company hiring bar](01-company-hiring-bar/README.md) · [Quality of hire and TA metrics](23-quality-of-hire-and-ta-metrics/README.md) · [AI governance](25-ai-governance-and-compliance/README.md) |
+| **Recruitment manager** | [Intake and role brief](06-intake-and-role-brief/README.md) · [Hiring manager calibration](07-hiring-manager-calibration/README.md) · [Running the TA team's week](26-ta-team-operating-rhythm/README.md) |
+| **Recruiter** | [Sourcing and search](10-sourcing-and-search/README.md) · [Screening calls](15-screening-calls/README.md) · [A real search, start to finish](case-studies/financial-services-gtm-recruiter-search/README.md) |
 
 ## How to use this with your AI assistant
 
