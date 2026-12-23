@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.4 · 23 December 2026
+- Market mapping (09): a new company group, brand-new companies found through public company registers. Market map template updated.
+- Market mapping (09): two new people sources, former founders and early startup employees, and research grants and funded projects.
+- Sourcing (10) and `likely-to-move-score`: a separate "starting something" flag, kept out of the score and never mentioned in messages.
+- Talent pools (11): go back to a team when someone joins, leaves or takes on a new area, not only each quarter.
+- `public-work-finder`: grant and funded-project databases as a source, and what to do when web search isn't available.
+- Tools sections (09, 10): founder-detection tools, public company registers and grant databases.
+
 ## v1.3 · December 2026
 - New: `FIRST-90-DAYS-AS-HEAD-OF-TA.md`, and an "If you're hiring a TA leader: start here" section on the front page.
 

@@ -24,6 +24,7 @@ Work out which companies employ people who do this work, using the role context 
 - **Adjacent industries:** the same kind of work for a different customer.
 - **Companies like your best past hires' employers:** take the companies your strongest people came from and find similar ones.
 - **Companies with the right customers or buyers:** for go-to-market roles, people who've sold to, or recruited for, the same kind of buyer.
+- **Brand-new companies:** startups you find through public company registers and new business filings, before they show up in company databases. Few recruiters are looking at them yet. A strong person might join one to own a whole area as one of the first people on the team.
 
 Put them in tiers: **Tier 1** (source first, with a one-line reason each), **Tier 2** (next) and **Tier 3** (worth a look). For each company, note in a sentence what would make this role appealing to someone working there.
 
@@ -83,6 +84,8 @@ One search on one platform finds the same people every other recruiter finds. Pu
 - **People who used to do the work** and may want to return to it.
 - **Lookalikes of your strongest people:** take your best past hires or finalists and find people with similar career paths, companies and communities.
 - **Public signals of skill:** conference speakers, award lists, podcast guests, newsletter writers, open-source contributors, people active in the right communities (module 10).
+- **Former founders and early startup employees:** judge them on what they built and the evidence for it, not on the word "founder" in their title. A product that shipped, customers won or a team hired tells you more than the title does.
+- **Research grants and funded projects:** grant records name the researcher and describe the work, so they show who is doing serious work in a field, often before it appears on a profile.
 
 Stop when each new pull adds very few new people. That tells you you're close to covering the market. Write down roughly what share of the market you think you've reached, and how you estimated it.
 
@@ -115,6 +118,8 @@ For every search, write down: the sources used, how many people came from each, 
 - **Company data:** ZoomInfo, Apollo, Crunchbase, PitchBook, LinkedIn Sales Navigator; PredictLeads for similar companies, funding, job openings and news; Clay to combine sources.
 - **People data and work histories:** LinkedIn Recruiter, SeekOut, Juicebox, Gem, Apollo, People Data Labs, Coresignal, Clay.
 - **Signals:** company news and funding feeds (PredictLeads, Crunchbase), layoff trackers, job-post signal readers.
+- **Brand-new companies and founders:** founder-detection tools investors use (Evertrace, Harmonic); public company registers (for example UK Companies House, US state business filings, UAE trade licence registers).
+- **Research grants:** NIH RePORTER, NSF Award Search, EU CORDIS, UKRI Gateway to Research.
 - **Keeping it in one place:** a spreadsheet, Airtable, or your ATS's sourcing CRM.
 
 Check each data provider's terms and the privacy rules where you hire before collecting people data.

@@ -104,6 +104,8 @@ Recent events count for more than old ones, and two signals together count for m
 
 Use these only to decide who to contact first. Keep them separate from whether the person fits the role, and **never mention them in a message**.
 
+Keep one signal apart from the rest: **starting something**. A bio changed to "building…" or "something new", new public code repositories, or a new company website often appear before anything changes on LinkedIn. Record it as a separate flag, not a reason to move someone up the list. The person may be leaving to found their own company, not to join yours. It's most useful for founder-type roles and first-team hires, and it's a cue to watch the new company: if it gets going, it will soon need its first hires. Use only public, professional information, and like the other signals, never mention it in a message.
+
 ## Prompts that help
 
 Keep candidate names, contact details and CVs out of general-purpose AI tools. Use the brief and people's public work.
@@ -118,6 +120,8 @@ Keep candidate names, contact details and CVs out of general-purpose AI tools. U
 - **Boolean help:** Boolean builders in most sourcing tools; the `search-string-builder` skill.
 - **Enrichment:** Clay, Apollo, People Data Labs, Hunter, ContactOut; or an AI tool with web search for small, careful batches.
 - **Public work:** GitHub, Sessionize, Google Scholar, Kaggle, Hugging Face, Dribbble, Behance, podcast directories.
+- **Founders and brand-new companies:** founder-detection tools investors use (Evertrace, Harmonic); public company registers (for example UK Companies House, US state business filings, UAE trade licence registers).
+- **Research grants:** NIH RePORTER, NSF Award Search, EU CORDIS, UKRI Gateway to Research.
 
 Respect each platform's terms of use. Don't scrape sites that forbid it, and don't log in with automated tools where that's not allowed.
 

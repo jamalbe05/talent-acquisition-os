@@ -5,7 +5,7 @@ Use with module 09. One per role or role family.
 **Role:** [ ] · **Location:** [ ] · **Version / date:** [ ] · **Requirements version:** v[ ]
 
 ## 1. Target companies
-| Company | Group (competitor / one size bigger / one size smaller / adjacent / like past hires' employers / right buyers) | Stage (founder-led / early growth / professionalising / scaling) | Tier (1/2/3) | Why someone there would care | Source database |
+| Company | Group (competitor / one size bigger / one size smaller / adjacent / like past hires' employers / right buyers / brand-new company) | Stage (founder-led / early growth / professionalising / scaling) | Tier (1/2/3) | Why someone there would care | Source database |
 |---|---|---|---|---|---|
 | | | | | | |
 

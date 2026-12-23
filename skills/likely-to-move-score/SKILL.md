@@ -21,10 +21,11 @@ A list of people who've already passed screening, with their current role start 
 3. Add up, and sort into contact order: first, next, later. Nobody is dropped for a low score.
 4. For each person, list which signals applied and the source for each.
 5. Add a reminder: use this for order only; never mention these signals in outreach; it doesn't change anyone's fit.
+6. Report **starting something** as a separate yes/no flag, with its source, and leave it out of the score (no points added or removed). It means public, professional signs that the person is starting their own venture: a bio changed to "building…" or "something new", new public code repositories, or a new company website. Keep it apart because the person may be leaving to found a company rather than to join yours. It's most useful for founder-type or first-team roles, and as a cue to watch the new company for its first hires. Like the other signals, never mention it in a message.
 </instructions>
 
 <output_format>
-A table: ID | time in seat | vesting | company change (link) | team change | open to work | recently joined or promoted | total | contact order. Then the reminder.
+A table: ID | time in seat | vesting | company change (link) | team change | open to work | recently joined or promoted | total | contact order | starting something (separate flag, link). Then the reminder.
 </output_format>
 
 You score timing. The recruiter decides who to contact and when.

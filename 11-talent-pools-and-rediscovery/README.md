@@ -48,6 +48,8 @@ Timing beats interest. Someone who said "not now" three months ago may be ready 
 - **Month 2:** re-contact everyone marked "replied, not now" or "never contacted". Make each message specific: say what's changed since you last spoke (a new team, funding, a new product, a new role).
 - **Month 3:** close the loop with everyone in a process; archive anyone who's clearly declined; plan next quarter's sourcing from the hiring plan.
 
+Don't wait for the quarter if something changes. When someone joins a team you're watching, someone leaves it, or someone takes on a new area, go back to that team and look again. Each change can open a gap, or make someone more open to talking.
+
 Example messages (adapt to your voice):
 
 > **Said "not now" before:** "Hi [name], we spoke [a few months] ago about [role]. The timing wasn't right then. I'm getting back in touch because [specific change]. Open to a quick catch-up?"
