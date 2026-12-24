@@ -32,6 +32,7 @@ Copy from the signed role brief: must-haves (as evidence), nice-to-haves, what w
 - **Titles:** [about eight, including odd ones]
 - **Skill keywords and synonyms:** [fifteen to twenty]
 - **Seniority wordings:** [ ]
+- **Plain descriptions of the result, per must-have:** [three to five phrases each, in the words someone doing the work would use]
 
 ## 5. Target profiles (two or three)
 | Profile name | Background (two sentences) | Where to find them | What would make them move |

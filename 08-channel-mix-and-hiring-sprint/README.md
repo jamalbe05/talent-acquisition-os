@@ -51,6 +51,8 @@ For every step, write down three things: **who owns it**, **what "done" looks li
 
 If you're running several roles, add a one-line summary at the top: how many roles, how many hires you expect by day 30, and the single biggest risk across all of them. That's the line leadership will read.
 
+**Write the pass or fail lines down at kickoff, before any results arrive:** how many days the search gets before it can be judged, the reply rate and hiring-manager yes rate below which you change something, how fast feedback must come back, and the shortlist and offer dates. Each Friday, the search gets one verdict against those lines: fix the basics first, too early to judge, re-scope, escalate, keep going, or ahead. Template: `templates/search-kill-or-keep.md`; skill: `skills/search-kill-or-keep/`.
+
 Senior and niche roles take longer. Stretch the weeks, but keep the Friday checks.
 
 ### Optional: the short posting window

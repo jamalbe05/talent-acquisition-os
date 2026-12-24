@@ -20,6 +20,12 @@ Use with module 11. Keep it in your ATS or CRM if you can; this shows the fields
 | Consent / contact preference | |
 | Notes on what matters to them | Keep it relevant and respectful |
 | Original role, stage, decision | Never overwrite |
+| Reason they didn't join | Marked "not now" or "never" |
+| Facts check | Current / moved / unchecked, with the date checked |
+| Fit for the open role | Strong / possible / unlikely / unknown, with the evidence |
+| Warmth | Referral / silver medalist or finalist / declined offer / former employee / said not now / engaged / past applicant / cold |
+| Timing signals | Each with its source and date; they fade (full for 30 days, half by 60, none after 90, unless you set your own) |
+| Lane | P1 act today / P2 personal message / P3 nurture / P4 check first / P5 not a fit / waiting |
 
 ## Quarterly cadence
 | Month | Do | Done? |
@@ -32,6 +38,12 @@ Use with module 11. Keep it in your ATS or CRM if you can; this shows the fields
 | Role | Group checked | People checked | Excluded (do-not-contact, deleted, identity unsure) | Possible fits sent to review | Outcome |
 |---|---|---|---|---|---|
 | | | | | | |
+
+## Settings (agree before scoring)
+- Revisit window after "not now" or a declined offer: [ ] months
+- Reasons that mean "not now": [ ] · Reasons that mean "never": [ ]
+- Cooldown after the last contact: [ ] days
+- How fast timing signals fade: [ ]
 
 ## Tagging glossary
 | Tag | Meaning | Use when |

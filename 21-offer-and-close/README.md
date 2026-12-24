@@ -52,6 +52,7 @@ Generic references ("would you hire them again?") tell you little. Make them use
 - **Get the candidate's permission** before contacting anyone, and never contact their current employer without explicit agreement.
 - **Prefer people who managed them,** and people who worked with them recently, on work relevant to this role.
 - **Ask about specific requirements** where your evidence is weakest, using real examples: "Tell me about a time [name] had to [requirement]. What did they do? What was the result?"
+- **Test contribution, not just that the job existed.** "What was their own part, versus the team's?" "What changed because of their work?" "What did you rely on them for?" Then update the evidence record on the evidence card (`EVIDENCE-RULES.md`).
 - **Listen for "good, but…"** and ask what's behind it.
 - **Ask how best to support them** in their first months. The answer feeds onboarding.
 - Write notes the same way as interview notes: what was said, and which requirement it supports.

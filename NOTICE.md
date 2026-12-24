@@ -13,3 +13,7 @@ Selling this material, or using it in paid recruiting, staffing or consulting se
 ## How to credit
 
 "Based on *Talent Acquisition OS* by Hamza Jamal, https://github.com/jamalbe05/talent-acquisition-os, CC BY-NC 4.0."
+
+## Third-party material
+
+Some rules and skills are adapted from Clay's MIT-licensed skills library. Credit and the MIT licence text are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

@@ -34,7 +34,28 @@ When a role opens, check the pool first:
 4. **Refresh only what matters:** current employer, title, location, time in role, any new public work. Store new facts with the date you found them.
 5. **Compare each person with today's role** using the written must-haves. Note the likely fit, the evidence, the gaps and how confident you are.
 6. **Check for duplicates** against people already in a process, and who owns the relationship.
-7. **Send promising people to a person for review,** then record the decision and outcome in the ATS.
+7. **Score fit, warmth and timing separately,** then put each person in a lane (below).
+8. **Send promising people to a person for review,** then record the decision and outcome in the ATS.
+
+### Lanes: who to contact first
+
+Keep three judgements apart rather than blending them into one score (`EVIDENCE-RULES.md`):
+- **Fit:** could they do this role? From the must-haves, with evidence.
+- **Warmth:** do they know you? Warmest first: referral, silver medalist or past finalist, declined an offer for a "not now" reason, former employee who left well, said "not now", engaged recently, past applicant, cold.
+- **Timing:** is something changing for them now? Only dated signals count, and they fade (a starting point: full for 30 days, half by 60, nothing after 90).
+
+Then sort:
+
+| Lane | Who | What to do |
+|---|---|---|
+| **P1 Act today** | Strong fit, warm and a fresh signal; any strong-fit referral | The hiring manager or recruiter writes personally, today |
+| **P2 Personal message** | Strong fit with warmth or a fresh signal; possible fit that is warm with a fresh signal; a "not now" or declined offer inside your revisit window | A specific message from the recruiter |
+| **P3 Nurture** | Possible fit with warmth or a signal; strong fit with neither | Stay in touch: content, events, the quarterly re-contact |
+| **P4 Check first** | Fit unknown, or facts not checked for someone who would be P1 or P2 | Check what's changed before contacting |
+| **P5 Not a fit** | Unlikely fit with nothing warm | Keep in the pool for other roles |
+| **Waiting** | Contacted recently, or in another process | Leave alone until the cooldown ends |
+
+Before scoring, agree the **revisit window** (how long after a "not now" someone is worth a new look), which reasons for not joining mean "not now" and which mean "never", and a **cooldown** after the last contact. Check stored facts by asking whether they've changed, not how old they are: a person who has moved company may be warmer, not colder. Timing signals decide the order of contact; they never go in the message.
 
 Use three to five of these real past candidates in the hiring-manager calibration (module 07). It's the fastest way to agree what good looks like.
 
@@ -72,7 +93,7 @@ When you ask for time or tools for rediscovery, make the case on two things rath
 ## Tools that help here
 
 - **Pools and re-contact:** Gem, Ashby, Greenhouse CRM, Lever Nurture, Beamery, Avature.
-- **Searching past candidates by meaning:** Ashby's AI search, Gem, SeekOut.
+- **Searching past candidates by meaning:** Ashby's AI search, Gem, SeekOut. Use it to find people, then check fit against the must-haves (module 13).
 - **Refreshing data:** Clay, People Data Labs, Coresignal (check each provider's terms and your privacy rules).
 
 ## Before you move on
@@ -81,6 +102,7 @@ When you ask for time or tools for rediscovery, make the case on two things rath
 - [ ] Every pool member has a one-line reason, status, priority and next contact date
 - [ ] Rediscovery run for every new role before external sourcing
 - [ ] History kept; refreshed facts dated
+- [ ] Fit, warmth and timing scored separately; every person in a lane with a one-line reason
 - [ ] Quarterly re-contact cadence in the calendar
 - [ ] Tagging glossary written; lasting tags only
 - [ ] Deletion schedule and consent records in place

@@ -45,6 +45,7 @@ Copy these into your own documents, sheets or ATS and adapt them. Each one is ex
 | [Screening call guide](screening-call-guide.md) | 15-screening-calls  |
 | [Screening review sheet](screening-review-sheet.md) | 13-evidence-screening-and-ranking  |
 | [Search plan](search-plan.md) | 10-sourcing-and-search  |
+| [Search kill-or-keep](search-kill-or-keep.md) | 08-channel-mix-and-hiring-sprint, 26-ta-team-operating-rhythm  |
 | [TA budget](ta-budget.md) | 03-ta-budget-and-business-case  |
 | [TA dashboard](ta-dashboard.md) | 23-quality-of-hire-and-ta-metrics  |
 | [TA operating rhythm](ta-operating-rhythm.md) | 26-ta-team-operating-rhythm  |

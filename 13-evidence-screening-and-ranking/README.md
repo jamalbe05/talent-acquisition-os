@@ -9,7 +9,7 @@ Once you have a list of people, you have to decide who to contact first. Most te
 3. A **human review** record, including every time a person overrode the ranking and why.
 4. A **screening guide** for the unknowns, so the first call fills the gaps.
 
-Templates: `templates/evidence-card.md`, `templates/screening-review-sheet.md`. Skills: `skills/evidence-screener/`, `skills/likely-to-move-score/`.
+Templates: `templates/evidence-card.md`, `templates/screening-review-sheet.md`. Rules: `EVIDENCE-RULES.md`. Skills: `skills/evidence-screener/`, `skills/likely-to-move-score/`.
 
 ## Step 1: Turn the must-haves into a checklist
 
@@ -27,6 +27,14 @@ For each person, and for each must-have, record one of four results:
 - **Partial:** some evidence. Quote it and say what's missing.
 - **Gap:** clear evidence that they don't have it (for example, they've never done this kind of work).
 - **Unknown:** no evidence either way yet.
+
+**Grade the line before it counts.** A line that sits close to the job ad's wording isn't proof. Grade each line you quote from 0 to 3 (`EVIDENCE-RULES.md`):
+- **0:** only big words ("Leveraged machine learning and predictive analytics to drive customer retention insights");
+- **1:** an activity, nothing specific ("Built churn models");
+- **2:** a specific action and what it was done on ("Worked out which customers were about to leave");
+- **3:** level 2, plus who used it, how often or what changed ("…and sales called my list every Monday").
+
+Only level 2 or 3 can make a "meets". Level 1 is partial at most. Level 0 is "unknown", with a question for the call. Use the **swap test**: if a line could sit unchanged on hundreds of other CVs, it's level 1 at most. Wording copied from the job ad earns nothing, and costs nothing: grade what the line says was done, not how it's written. For "we" lines, keep the level and add a question about the person's own part.
 
 **"Unknown" is not "no."** Profiles often don't say whether someone did something. Strong people with short profiles, people writing in their second language, and people whose job titles hide their real work all end up as "unknown" on a quick read. An unknown is a question for the first call (Step 6), not a reason to reject.
 
@@ -85,6 +93,10 @@ Screening decides **who's worth talking to**. Assessment (modules 15 and 16) pro
 - Watch pass rates at each stage, by source and company size, and by group where you're allowed to collect that data. If one group drops off sharply at a stage, look at the rule doing it.
 - Keep the version history of your rules, the override log and the test-set results. If a decision is ever questioned, you can show what you checked, how and who decided.
 
+## Search by meaning to find people, not to rank them
+
+AI search and AI match scores in ATS and sourcing tools mostly measure how close a profile's words are to the job ad. They're good for building a wide list, because they find people who describe the work in other words. They aren't evidence of fit: a tailored CV scores high, and a strong person who never tailored theirs scores low. Use them to find people; decide the order with Steps 2 and 3. If you have a tool's scores, look at where they disagree most with your tiers (a high score with only level 0 or 1 lines, a low score with level 3 lines). Those disagreements are where tools mislead.
+
 ## Tools that help here
 
 - **Reading profiles against requirements:** the `evidence-screener` skill in a Claude Project with your role context file (with identifying details removed); AI matching in your ATS or sourcing tool (Ashby, Gem, SeekOut, Juicebox).
@@ -103,7 +115,8 @@ Screening decides **who's worth talking to**. Assessment (modules 15 and 16) pro
 ## Before you move on
 
 - [ ] Must-haves turned into a checklist with clear and partial evidence defined
-- [ ] Every person checked: meets / partial / gap / unknown, with quoted lines
+- [ ] Every person checked: meets / partial / gap / unknown, with quoted lines graded 0 to 3
+- [ ] No "meets" resting on a level 0 or 1 line; AI match scores used to find people, not to rank them
 - [ ] Identifying details removed before any AI reads profiles; hidden-instruction check on
 - [ ] Tiers by must-haves, not a single total; top tier ordered side by side with reasons
 - [ ] Screening checked against the test set; rules versioned

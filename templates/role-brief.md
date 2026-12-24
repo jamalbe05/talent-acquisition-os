@@ -75,6 +75,8 @@ Based on the job only. Never on career gaps, age, background or anything unrelat
 ## Search language
 - **Titles people actually use (about eight, including odd ones):** [ ]
 - **Skill keywords and synonyms:** [ ]
+- **Plain descriptions of the result, per must-have (how someone doing the work would say it):** [M1: three to five phrases] [M2: ]
+- **Level 3 example, per must-have (a strong CV line: the action plus who used it or what changed):** [M1: ] [M2: ]
 - **Ways the seniority is written:** [ ]
 - **Why they'd move:** [ ]
 

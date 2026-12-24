@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.5 · 24 December 2026
+- New: `EVIDENCE-RULES.md`. Grade every CV line 0 to 3 for what it shows the person did, a swap test, "copying the job ad's words earns nothing either way", AI search for finding people rather than ranking them, one evidence record per candidate across stages, and twelve habits shared by the skills. Several are adapted from Clay's MIT-licensed skills library; credit and licence in `THIRD-PARTY-NOTICES.md`.
+- `evidence-screener`, evidence card and module 13: line levels, the swap test, "we" lines, and comparing AI match scores with the evidence instead of using them.
+- Intake (06), role brief, role context file, `intake-to-role-brief`, `talent-context-pack` and `search-string-builder`: plain descriptions of the result for each must-have, and a level 3 example.
+- Integrity (14) and `candidate-integrity-check`: check claims against sources the candidate didn't write; claimed only, backed up or contradicted.
+- References (21), reference check template and `pre-offer-risk-check`: questions that test what the person personally did.
+- Quality of hire (23) and `quality-of-hire-tracker`: check whether stronger CV lines and AI match scores predicted results.
+- Talent pools (11), pool tracker and `talent-pool-rediscovery`: fit, warmth and timing scored separately; lanes P1 to P5; revisit window, cooldown and a check of whether stored facts have changed.
+- Outreach (19) and `first-touch-writer`: evidence card, remove-the-signal and swap tests, a writing check for AI patterns, and three results (ready for review, needs rewrite, research needed).
+- New skill `search-kill-or-keep` and template `search-kill-or-keep.md`: pass or fail lines agreed at kickoff and one weekly verdict per search. Linked from modules 08 and 26.
+
 ## v1.4 · 23 December 2026
 - Market mapping (09): a new company group, brand-new companies found through public company registers. Market map template updated.
 - Market mapping (09): two new people sources, former founders and early startup employees, and research grants and funded projects.

@@ -28,7 +28,7 @@ Hiring well is everyone's job. Leaders can't hand accountability for building st
 ## Step 2: Run a steady rhythm
 
 **Weekly**
-- Friday check on every open role: progress against the sprint plan, risk colour, what's blocked, decisions needed (module 08).
+- Friday check on every open role: progress against the sprint plan, risk colour, what's blocked, decisions needed (module 08). Judge each search against the lines agreed at kickoff, not against how the week felt: one verdict per search (fix the basics first, too early to judge, re-scope, escalate, keep going, ahead). Template: `templates/search-kill-or-keep.md`; skill: `skills/search-kill-or-keep/`.
 - Pipeline review with each hiring manager on the agreed channel.
 - Unanswered candidates and overdue feedback cleared.
 

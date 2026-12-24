@@ -19,7 +19,7 @@ The user wants one of two things: **build or update** the context file, or **che
 1. **Requirements** from the brief.
 2. **Pay:** one agreed range (not "it depends"), where it sits against the market's low, middle and high points, with sources, and non-cash levers if below market.
 3. **Market:** roughly how many qualified people exist in the location; how many are likely open to a move (an estimate, labelled); who else is hiring them; whether it's getting harder or easier to fill than six months ago; typical time to fill.
-4. **Search language:** titles (about eight, including odd ones), fifteen to twenty skill keywords and synonyms, seniority wordings.
+4. **Search language:** titles (about eight, including odd ones), fifteen to twenty skill keywords and synonyms, seniority wordings, and three to five plain descriptions of the result for each must-have (how someone doing the work would say it).
 5. **Target profiles:** two or three, each with a two-sentence background, where to find them and what would make them move.
 6. **Channels:** ranked strongest first for this role, with why and how to reach each.
 7. **Target companies** in three tiers, with a reason for each Tier 1 company.

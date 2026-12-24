@@ -50,6 +50,8 @@ Look for these, and treat each one as a reason to check, never as proof:
 - **Major claims with no public trace** anywhere.
 - **Profile photos** that look generated or stock-like.
 
+Check claims against a source the candidate didn't write: their public work, the employer's own site, a referee you find yourself. Re-reading the same profile in another tool, or re-running the same data provider, only agrees with itself. Record each important claim on the evidence card as claimed only, backed up or contradicted, and carry it forward to the next stage (`EVIDENCE-RULES.md`).
+
 For anything medium or high risk, write down the **exact check** to run: a live video call with ID, a question only the real person could answer about their past work or employers, or a reference you find yourself.
 
 ## Step 5: During interviews

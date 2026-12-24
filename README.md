@@ -49,8 +49,9 @@ See [HOW-TO-USE-WITH-ANY-AI.md](HOW-TO-USE-WITH-ANY-AI.md) for Claude, ChatGPT/C
 | **Grow and govern** | `22-onboarding-and-first-90-days` · `23-quality-of-hire-and-ta-metrics` · `24-retention-and-career-growth` · `25-ai-governance-and-compliance` · `26-ta-team-operating-rhythm` | Did the hire work, is the process fair, and is the TA team set up to keep doing this? |
 
 Also in the repo:
-- [`skills/`](skills/README.md): 47 Claude skills, one per job (for example `intake-to-role-brief`, `evidence-screener`, `debrief-decision-memo`).
-- [`templates/`](templates/README.md): 47 templates: intake guide, role brief, scorecard, interviewer brief, rejection messages, offer check, quality-of-hire tracker and more.
+- [`skills/`](skills/README.md): 48 Claude skills, one per job (for example `intake-to-role-brief`, `evidence-screener`, `debrief-decision-memo`).
+- [`templates/`](templates/README.md): 48 templates: intake guide, role brief, scorecard, interviewer brief, rejection messages, offer check, quality-of-hire tracker and more.
+- [`EVIDENCE-RULES.md`](EVIDENCE-RULES.md): how to grade a CV line 0 to 3, one evidence record per candidate, and twelve habits that make every skill more reliable.
 - [`case-studies/`](case-studies/financial-services-gtm-recruiter-search/README.md): a worked example from a real search, with every identifying detail removed.
 
 ## The rules that run through every module
@@ -62,6 +63,7 @@ Also in the repo:
 - **People decide.** AI can find, summarise, schedule and draft. A trained person makes every advance or reject decision, and can disagree with the tool.
 - **Candidates are people we'll meet again.** Say when they'll hear back, tell them the truth, and reject them like a person would.
 - **Measure quality, not just speed.** Getting faster at the wrong hires isn't progress.
+- **Wording isn't evidence.** A CV that sits close to the job ad's words can have nothing behind it. Grade what each line shows the person did, use AI search to find people rather than rank them, and build up evidence stage by stage. See [EVIDENCE-RULES.md](EVIDENCE-RULES.md).
 
 ## Who this is for
 

@@ -73,7 +73,7 @@ Use it for three things:
 
 - **Profiles and notes:** your ATS (Ashby, Greenhouse, Lever, Workable), LinkedIn Recruiter projects.
 - **Collecting verdicts quickly:** a shared Google Sheet or Notion table (profile link, verdict, reason), or the "review candidates" feature in your ATS.
-- **Searching past candidates by meaning, not just keywords:** Ashby's AI search, Gem, Juicebox. Narrow the list inside your ATS first, and only then send anything to an outside AI tool. It's cheaper and keeps candidate data where it belongs.
+- **Searching past candidates by meaning, not just keywords:** Ashby's AI search, Gem, Juicebox. Narrow the list inside your ATS first, and only then send anything to an outside AI tool. It's cheaper and keeps candidate data where it belongs. Use meaning search to find people, not to rank them: decide fit with the evidence check in module 13.
 
 ## Worked example
 

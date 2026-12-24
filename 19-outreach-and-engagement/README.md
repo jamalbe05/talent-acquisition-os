@@ -42,6 +42,13 @@ Then, in order:
 
 **Never mention** the signals you used to decide timing: their layoffs, their vesting date, their manager leaving. It's intrusive.
 
+**Test every draft before it goes out** (`EVIDENCE-RULES.md`):
+- **Keep an evidence card:** the real detail, its source link and date, and how you know it's about this person and not someone with the same name.
+- **Remove-the-signal test:** take out the sentence with their detail. If the rest still works for anyone, it's a template with a name in it. Rewrite it.
+- **Swap test:** if you sent it to the next person on your list, the opening and the "why this suits you" line should no longer be true.
+- **Read it for AI patterns:** filler ("just checking in", "circling back", "I came across your profile"), words like "unlock", "seamless" or "game-changer", "It's not X, it's Y", every paragraph the same length, a last line that repeats the message.
+- **"Research needed" is a good result.** If there's nothing real to say yet, don't send. Find something first.
+
 Write **two subject lines** for each email and test them. If the role offers two or fewer office days, saying so in the subject line can help.
 
 ## Step 3: Follow up with something new each time

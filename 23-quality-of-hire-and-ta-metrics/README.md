@@ -40,7 +40,8 @@ This is where quality of hire becomes useful rather than just reported. Every qu
 4. **Look at the context before blaming the hiring decision:** was it the assessment, the onboarding, the manager's support or the role itself?
 5. **Review everyone who left in their first year:** was it a hiring miss (which requirement?), an onboarding or management issue, or something nobody could have predicted?
 6. **Compare by source and route:** do people from sourcing, referrals, inbound or internal moves do differently? If you use AI screening, compare AI-screened hires with others at six months. Cheap is only cheap if it works.
-7. **Change the scorecards, questions and search filters** based on what you find, but only after a proper review, not after one anecdote.
+7. **Check whether screening evidence predicted anything.** Compare people who passed screening on level 2 or 3 CV lines with people who passed on level 0 or 1 lines (`EVIDENCE-RULES.md`): who did better in interviews and at 90 and 180 days? Do the same for any AI match score. This is how you find out whether "looked perfect on paper" means anything in your roles.
+8. **Change the scorecards, questions and search filters** based on what you find, but only after a proper review, not after one anecdote.
 
 As you collect enough data on outcomes (a few dozen hires in a role family), you can start to test which screening signals genuinely predict success. Until then, keep the evidence and keep reviewing.
 
