@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5.1 · 24 December 2026
+- Module 28: new "Read each job post before you write" section. Pull hard-to-fill signs, the goal, tools and reports-to from every post ("none" when the post is silent), skip weak posts, open on the strongest field with its quote, and keep one row per company.
+- `client-why-now-brief`, `hiring-signal-account-ranker` and `talent-competitor-radar` now read job posts for those facts instead of only counting them; the account signal ranking template has a job-posts table.
+
 ## v1.5 · 24 December 2026
 Evidence rules, and skills adapted from Clay's public skills library for talent acquisition (credit in `THIRD-PARTY-NOTICES.md`). All new material is untested in live searches; please share results.
 

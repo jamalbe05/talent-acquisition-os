@@ -16,9 +16,14 @@ Use with module 28 and the `hiring-signal-account-ranker` skill. Agree the windo
 Tiers: act now [ ]+ · warm [ ]–[ ] · watch [ ]–[ ] · not now below [ ]
 
 ## Ranking
-| Rank | Company | Size | Tier | Score | Parts (raw counts): hiring · roles · growth · leadership · risk | Dated reasons with sources (risk first) |
-|---|---|---|---|---|---|---|
-| | | | | | | |
+| Rank | Company | Size | Tier | Score | Parts (raw counts): hiring · roles · growth · leadership · risk | Job posts: strong or weak, with the quote | Dated reasons with sources (risk first) |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+## Job posts read (one row per company; similar roles listed as context)
+| Company | Role (most detailed post) | Hard-to-fill signs | Goal | Tools named | Reports to | Quote and link | Other similar roles |
+|---|---|---|---|---|---|---|---|
+| | | none / … | none / … | none / … | none / … | | |
 
 ## Excluded
 [company · reason (client, non-solicit, not confirmed)]

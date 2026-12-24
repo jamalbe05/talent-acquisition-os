@@ -18,8 +18,9 @@ If web search isn't available, say so and give the searches to run for each comp
 3. Drop anything that was in the last sweep, unless something new happened.
 4. Write each item as a **fact** (what happened, date, link) and, separately, a **read** (what it might mean for you), labelled as a read.
 5. Say what each change **opens**: a sourcing window (people likely to be unsettled), pay pressure (their ranges moved), a pitch angle (your office days or stability compare well), or a risk (they're hiring the people you want).
-6. Mark how strong each item is: strong (official announcement, job post), medium (reliable news), weak (single unconfirmed report).
-7. Remind the user that these signals guide where and when to look, and are never mentioned in outreach.
+6. **Read their new job posts, not just count them.** For each, note the tools named, the team and who it reports to, and the goal the hire is for ("to open our Riyadh office"), with the quote. Read all of a company's new roles together: they often show where the whole company is heading, such as a new team or market.
+7. Mark how strong each item is: strong (official announcement, job post), medium (reliable news), weak (single unconfirmed report).
+8. Remind the user that these signals guide where and when to look, and are never mentioned in outreach.
 </instructions>
 
 <output_format>

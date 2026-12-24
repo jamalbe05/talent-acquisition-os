@@ -44,7 +44,27 @@ Score each company in parts: overall hiring against its size and usual level, ro
 
 ## Step 4: Brief the account and find the person
 
-Before contacting a company, write a short why-now brief (`client-why-now-brief`): what's changing, with dates and sources; who owns hiring; up to three angles, each tied to one dated event; and the proof you can honestly offer. Find the hiring manager behind the open roles, and the TA lead, with `target-team-map`. Mark whether each name is stated (in a post or announcement) or inferred (from titles).
+Before contacting a company, write a short why-now brief (`client-why-now-brief`): what's changing, with dates and sources; what its job posts actually say (below); who owns hiring; up to three angles, each tied to one dated event; and the proof you can honestly offer. Find the hiring manager behind the open roles, and the TA lead, with `target-team-map`. Mark whether each name is stated (in a post or announcement) or inferred (from titles).
+
+### Read each job post before you write
+
+"We saw you're hiring" is rarely a reason to write. The reason is usually inside the job description. Before anyone drafts a message, pull the same few facts out of every post, and write "none" for anything the post doesn't say:
+
+| Field | What to pull | Example |
+|---|---|---|
+| **Hard-to-fill signs** | "First", "founding" or "build from scratch"; the role re-posted; open 60 days or more | "You'll be our first sales hire in the UAE" |
+| **The goal** | The project or result the hire is for: a new market, a new team, a launch | "to open our Riyadh office in Q2" |
+| **Tools named** | Systems the person will use, which also tells you who you could source | "Procore and Primavera P6" |
+| **Reports to** | The team and the person the role reports to, so you know who to write to | "reporting to the Head of Projects" |
+| **The quote and link** | The exact sentence each field came from, and the posting URL | |
+
+Then decide in this order:
+1. **If hard-to-fill signs, the goal and tools are all "none",** it's a weak signal. Send a general note or skip the company.
+2. **Open on the strongest field:** hard-to-fill signs first, then the goal, then tools. One field, one opening line.
+3. **Keep the quote and link with the line,** so whoever reviews the message can see the sentence it rests on.
+4. **One company, one row.** If a company posts several similar roles in a week, keep the most detailed description and list the other roles as context.
+
+Doing the reading before the writing means the writer only sees facts, so it can't drift into "I saw you're hiring". It also helps to read all of a company's open roles together (sales, engineering, product): together they often show where the whole company is heading. `client-why-now-brief` does this reading for you.
 
 ## Step 5: Write something specific
 
@@ -84,6 +104,7 @@ Before a campaign starts, agree what would make you stop or change it: positive 
 - [ ] Signals dated by when they happened, inside a set window
 - [ ] Accounts ranked in parts, with weights agreed and reasons visible
 - [ ] Why-now brief and the right person for every account contacted
+- [ ] Each job post read for hard-to-fill signs, goal, tools and reports-to, with the quote kept; weak posts skipped; one row per company
 - [ ] Every message passes the remove-the-signal test and the writing check
 - [ ] Warm accounts worked first; moves by past contacts tracked
 - [ ] Campaign lines agreed before sending; weekly verdicts recorded
