@@ -60,6 +60,10 @@ AI screening interviews (voice or video agents that ask your questions and summa
 7. **A person reads every summary and makes every advance or reject decision.** The tool summarises; it doesn't decide.
 8. **Measure three things:** recruiter hours saved, how candidates do at the next stage, and how candidates rate the experience. Some candidates won't talk to a bot at all, so watch completion and drop-off too.
 
+## Prepare in five minutes
+
+Before each call, read a one-page brief: what you already know (with sources), the unknowns and partials from the evidence card turned into questions (biggest first), what matters to them in their own words, pay and timing to confirm, and what not to ask again. Template: `templates/call-prep-brief.md`; skill: `skills/call-prep-brief/`.
+
 ## Tools that help here
 
 - **Notes and recording:** Metaview, BrightHire, Fathom or Otter (with consent); your ATS scorecards.

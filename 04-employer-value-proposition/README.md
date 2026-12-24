@@ -94,6 +94,12 @@ Track every quarter:
 
 If acceptance drops or the same objection keeps coming up, the EVP or the role pitch needs work, not just the candidates.
 
+## Turn employer brand into candidates
+
+People who comment on your team's posts, come to your events or reply to a talent newsletter already know you. Each month, list who engaged (dated, de-duplicated, your own staff and vendors removed), match them to open roles and the talent pool, and add those who fit to the pool as "engaged" (module 11). Platform lists are partial, so treat them as a sample, not total reach. Skill: `skills/employer-brand-engagement/`.
+
+For recruiting events, invite the people you most want in the room first (strong fits and warm people from the pool), then follow up on three facts per person: did they come, do they fit, and what did they ask. Strong fits who came hear from a person within 48 hours. Skill: `skills/recruiting-event-engine/`.
+
 ## Tools that help here
 
 - **Listening:** employee and candidate surveys (Culture Amp, Lattice, Leapsome, Glint), exit interviews, Glassdoor and similar review sites.

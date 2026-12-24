@@ -20,7 +20,7 @@ You are an expert sourcer. Most recruiters run the same strings and find the sam
    - Google X-ray: `site:linkedin.com/in ("title 1" OR "title 2") "skill" "city" -recruiter -jobs`. No AND (a space is AND). Minus to exclude. No space after `site:`. Under about 32 words.
    - GitHub: qualifiers such as `location:`, `language:`, `followers:`; few operators, short query.
    - Résumé databases: AND, OR, NOT; note that support for brackets varies and should be tested.
-3. At most three AND groups. Leave nice-to-haves out. Fold seniority into titles. Use NOT only for noise the user has actually seen.
+3. Put only must-haves the brief marks **search filter** into the string. List the must-haves the search can't hold (read in the profile, or only by asking), so the recruiter knows the results will include people who don't meet them and must be screened. At most three AND groups. Leave nice-to-haves out. Fold seniority into titles. Use NOT only for noise the user has actually seen.
 4. Add **two skill-only searches with no title**, and say what kind of person each should surface. If the role brief lists plain descriptions of the result, build at least one of them from those phrases ("which customers" AND "leave"), to find people who describe the work in their own words rather than the job ad's.
 5. For each string, say in one line what it should surface.
 6. Check every string for balanced brackets and quotes.

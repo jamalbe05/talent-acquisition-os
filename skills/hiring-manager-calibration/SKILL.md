@@ -27,9 +27,10 @@ Inputs: the seven profiles with the manager's verdicts and reasons.
    - No to a full match: there's an unwritten requirement. Name it, then check whether it's evidence or a weak signal (years, degree, brand, industry). If weak, propose a testable version.
    - Liked the wildcard: list what they liked and add it to the search language.
    - Reasons that are feelings ("doesn't feel senior"): write the follow-up question to turn it into something testable ("What would you expect to see in their background that isn't there?").
-3. Write the revised brief changes as a table: what we saw | what it means | change to the brief.
-4. Add every labelled profile to the test set table.
-5. End with an approval note for the manager: what changed, what's needed, next step, "yes or no plus what to change." Point out that after sign-off, a new requirement restarts the clock.
+3. **Turn verdicts into written rules the next batch can use.** For each verdict with a reason, write a rule: "more like this, because…" or "less like this, because…", tied to something visible in the profile. Number the rules (r1, r2…) and show them to the manager to confirm, rather than inferring silently. In the next batch, say which rule moved which profile up or down.
+4. Write the revised brief changes as a table: what we saw | what it means | change to the brief.
+5. Add every labelled profile to the test set table.
+6. End with an approval note for the manager: what changed, what's needed, next step, "yes or no plus what to change." Point out that after sign-off, a new requirement restarts the clock.
 </mode>
 
 <mode name="check-screening">

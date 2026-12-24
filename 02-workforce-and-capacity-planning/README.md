@@ -118,6 +118,12 @@ Use it to flag the roles likely to be hardest next year and start building pipel
 
 Be honest about location. Say exactly how many office days a role needs. Vague hybrid policies cost you candidates, and so do policies where people come in only to sit on video calls. Treat hiring in other countries as a lasting part of workforce planning, chosen for access to skills, not just cost.
 
+## Watch the companies you compete with for talent
+
+Each month, sweep the companies your candidates also talk to and the companies your hires come from, and keep only what changed since last time, each item dated and linked: layoffs, leaders joining or leaving, new offices, office-day changes, pay ranges in their job posts, hiring speeding up or slowing down. Keep facts apart from what you think they mean, and note what each change opens for you. Feed the best items into the quarterly talent market brief. Skill: `skills/talent-competitor-radar/`.
+
+When you split searches across recruiters, use a written rule (each search's complexity-weighted load, each recruiter's current load and experience), so everyone can see why a search went where it did. The `recruiter-capacity-planner` skill can draft the allocation.
+
 ## Tools that help here
 
 - **Planning and headcount:** Pigment, Anaplan, ChartHop, Runn, or a shared spreadsheet with Finance.

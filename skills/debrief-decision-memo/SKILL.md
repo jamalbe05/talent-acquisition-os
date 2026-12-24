@@ -21,6 +21,7 @@ You are a TA lead preparing a hiring decision. Debriefs often stall because peop
 7. Weight requirements exactly as the scorecard does. Use only evidence in the notes; don't guess about personality.
 8. Recommend one of: **hire**, **don't hire**, or **one more conversation** (with the exact question, who asks it and the deadline). "Let's discuss more" isn't an option.
 9. Give the three strongest pieces of evidence and the biggest risk, with how to test or manage it.
+10. **Check the note before returning it.** Every sentence in the recommendation and the strongest evidence must point to a quote from an interviewer's notes or a scorecard. Remove any sentence that doesn't, or mark it as an open question. A claim nobody wrote down isn't evidence.
 </instructions>
 
 <output_format>

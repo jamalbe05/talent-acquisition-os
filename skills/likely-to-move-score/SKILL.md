@@ -17,11 +17,12 @@ A list of people who've already passed screening, with their current role start 
    - **Manager or close teammates left recently, or a new leader has arrived** = 2.
    - **Recently joined or promoted** (within roughly six to twelve months) = −2. Good timing for them, bad timing for you.
    - **Open to work** = 1 (real, but every recruiter can see it, so competition is higher).
-2. Give more weight to recent events: halve a signal's score if it's more than six months old. If two or more different signals happened within about a month of each other, add 1.
-3. Add up, and sort into contact order: first, next, later. Nobody is dropped for a low score.
-4. For each person, list which signals applied and the source for each.
-5. Add a reminder: use this for order only; never mention these signals in outreach; it doesn't change anyone's fit.
-6. Report **starting something** as a separate yes/no flag, with its source, and leave it out of the score (no points added or removed). It means public, professional signs that the person is starting their own venture: a bio changed to "building…" or "something new", new public code repositories, or a new company website. Keep it apart because the person may be leaving to found a company rather than to join yours. It's most useful for founder-type or first-team roles, and as a cue to watch the new company for its first hires. Like the other signals, never mention it in a message.
+2. **Signals fade.** Use the date each event happened, not the date it was found. Unless the user sets their own speeds, count a signal fully for three months, at half until six months, and not at all after twelve. If two or more different signals happened within about a month of each other, add 1. Because every signal has a date, the score can be re-run as of any date (for example, to check what the score would have said before a past hire moved).
+3. **Check the current job first.** A profile can show several "current" roles (a board seat, a part-time post, an old role nobody ended). Decide which is the main job and say why. If you can't confirm the person still works there, mark "check employment" and give the company and team signals 0 until it's confirmed.
+4. Add up, and sort into contact order: first, next, later. Nobody is dropped for a low score.
+5. For each person, list which signals applied and the source for each.
+6. Add a reminder: use this for order only; never mention these signals in outreach; it doesn't change anyone's fit.
+7. Report **starting something** as a separate yes/no flag, with its source, and leave it out of the score (no points added or removed). It means public, professional signs that the person is starting their own venture: a bio changed to "building…" or "something new", new public code repositories, or a new company website. Keep it apart because the person may be leaving to found a company rather than to join yours. It's most useful for founder-type or first-team roles, and as a cue to watch the new company for its first hires. Like the other signals, never mention it in a message.
 </instructions>
 
 <output_format>

@@ -97,6 +97,17 @@ Screening decides **who's worth talking to**. Assessment (modules 15 and 16) pro
 
 AI search and AI match scores in ATS and sourcing tools mostly measure how close a profile's words are to the job ad. They're good for building a wide list, because they find people who describe the work in other words. They aren't evidence of fit: a tailored CV scores high, and a strong person who never tailored theirs scores low. Use them to find people; decide the order with Steps 2 and 3. If you have a tool's scores, look at where they disagree most with your tiers (a high score with only level 0 or 1 lines, a low score with level 3 lines). Those disagreements are where tools mislead.
 
+## High-volume inbound: route, don't reject
+
+When hundreds of people apply, sort applications into review queues so strong applicants hear back fast:
+1. **Free checks first:** complete enough to judge, meets the location rule, work rights answered where it's lawful to ask, not a duplicate.
+2. **Closed questions:** each must-have becomes a yes, no or unknown question, answered with a quoted line, its level and a confidence number.
+3. **Rules agreed in advance:** every must-have "yes" above the agreed confidence line goes to fast-track review; any "no", "unknown", low confidence or flag goes to careful review; the rest to standard review.
+4. **A person reads every application** before any decision. Nobody is rejected by the router.
+5. **Each week, check each queue blind:** read 20 from each without seeing the queue, and compare.
+
+Template: `templates/applicant-routing-rules.md`; skill: `skills/applicant-router/`.
+
 ## Tools that help here
 
 - **Reading profiles against requirements:** the `evidence-screener` skill in a Claude Project with your role context file (with identifying details removed); AI matching in your ATS or sourcing tool (Ashby, Gem, SeekOut, Juicebox).

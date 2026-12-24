@@ -50,6 +50,10 @@ Use the map for:
 
 Review the map every quarter with the talent market brief (module 02). Tools, titles and demand drivers shift. Date every version.
 
+## Rest demand on dated events
+
+A demand driver is stronger when dated events sit behind it: a funding round, a contract award, a permit, a regulation's start date, a new site. Record when each happened (not when it was reported) and the link. A trend with nothing dated behind it is "to verify" (`demand-to-roles-mapper`).
+
 ## Tools that help here
 
 - **Job boards and company career pages:** the fastest source of real titles and keywords.

@@ -101,6 +101,12 @@ Recruiting work is changing. The routine parts are increasingly automated, and t
 
 If you hire in several countries, keep the core the same everywhere (intake and sign-off, evidence-based requirements, scorecards, approvals, data handling, metric definitions, handoffs) and adjust locally only what must change (language, law, pay practices, sourcing, interview norms). Document each local adjustment with an owner and a review date (module 01).
 
+## Handovers and alerts
+
+- **When someone leaves or changes role,** document each workflow, sheet and automation they run, test each one on three known records, write down the unwritten rules, and decide what to keep or switch off. Credentials are never written into the handover, only where they're stored. Skill: `skills/workflow-handover-check/`.
+- **Alerts:** a few alerts, each with an action and an owner, in one daily digest per recruiter (`recruiter-alerts`).
+- **Hiring-manager calls:** a one-page brief with each search's verdict, candidates to discuss and decisions needed (`call-prep-brief`).
+
 ## Tools that help here
 
 - **Running the process:** your ATS (Ashby, Greenhouse, Lever, Workday) for pipelines, approvals and reporting.

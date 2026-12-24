@@ -71,6 +71,10 @@ Write each one as: "Standard: [rule]. Local adjustment: [what changes in this ma
 - Upload it wherever your team builds briefs and scorecards (your ATS templates, or a Claude Project as project knowledge) so every role starts from it.
 - When a mis-hire happens, add what you learned to question 10.
 
+## Test the definitions before you use them
+
+Before anyone screens against the hiring bar, write down what meets, partial, gap and unknown mean for each dimension, how strong a CV line has to be to count (`EVIDENCE-RULES.md`), and what happens when no evidence is found. Then run the definitions on five to ten past candidates whose outcomes you know. Where the definitions and the known outcomes disagree, change the wording. The `company-hiring-bar-setup` skill drafts this step.
+
 ## Tools that help here
 
 - **Writing it together:** Notion, Google Docs, Confluence.

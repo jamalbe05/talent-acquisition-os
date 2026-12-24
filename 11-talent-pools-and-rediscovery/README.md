@@ -90,6 +90,12 @@ Don't pitch a different role to people who never replied as if it were fresh. Th
 
 When you ask for time or tools for rediscovery, make the case on two things rather than speed: **capacity** (each sourcer covers more roles, so you need fewer sourcers as you grow) and **keeping people** (a warm pool helps you replace experienced people faster and with less disruption). Module 03 has the investment case.
 
+## Track people you already know
+
+Former employees who left on good terms, past finalists and people who declined an offer change jobs. Each confirmed, dated move is a chance: a referral ask now, a re-hire conversation later (people who have just moved rarely move again soon), or a new team to source from. Check the move is real before acting, and reference the relationship, never the tracking. Skill: `skills/alumni-boomerang-tracker/`.
+
+Keep recruiters informed with a small set of alerts (a pipeline candidate changes job, a past finalist moves, a strong fit enters lane P1), delivered as one daily digest. Skill: `skills/recruiter-alerts/`. People who engage with your employer brand join the pool as "engaged" (module 04).
+
 ## Tools that help here
 
 - **Pools and re-contact:** Gem, Ashby, Greenhouse CRM, Lever Nurture, Beamery, Avature.

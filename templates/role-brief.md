@@ -29,12 +29,12 @@ Fill this in after the intake (module 06). Every later step reads from it: the m
 **Most important result in the first quarter:** [ ]
 
 ## Must-haves (four or five at most)
-| Must-have, written as evidence | The proof we'll look for | Where we'll test it (screen / interview stage) |
-|---|---|---|
-| [e.g. "Has owned a book of accounts through renewals and turned round at-risk ones"] | [e.g. "Can name the accounts, the warning signs they spotted and what they changed"] | [ ] |
-| | | |
-| | | |
-| | | |
+| Must-have, written as evidence | The proof we'll look for | Where it can be checked (search filter / read in the profile / only by asking) | Where we'll test it (screen / interview stage) |
+|---|---|---|---|
+| [e.g. "Has owned a book of accounts through renewals and turned round at-risk ones"] | [e.g. "Can name the accounts, the warning signs they spotted and what they changed"] | [read in the profile, then screen] | [ ] |
+| | | | |
+| | | | |
+| | | | |
 
 ## Evidence bar
 Three to five results this person has already achieved, written as outcomes rather than time served:

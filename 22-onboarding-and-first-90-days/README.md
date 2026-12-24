@@ -68,6 +68,10 @@ For senior roles, or roles where impact takes longer, choose check points that m
 
 Feed what you learn into module 23, so hiring gets better each quarter.
 
+## Watch for changes, not scores
+
+After each round of check-ins, look at what changed since the last one: a rating that dropped, a gap opening between the hire's view and the manager's, a manager change, a missed onboarding milestone, a role that differs from what was promised, a concern nobody followed up. Rank hires by how much changed, not by how low their scores are, and send each flag to the person who can help. Keep it need-to-know, and never use it for performance decisions. Skill: `skills/new-hire-health-radar/`.
+
 ## Tools that help here
 
 - **Onboarding workflows:** your HR system (BambooHR, HiBob, Rippling, Personio, Workday), or a shared plan in Notion or Asana.

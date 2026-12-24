@@ -70,6 +70,10 @@ Referral bonuses can create friction without increasing referrals, and some stro
 ### Step 5: Credit fairly, decide fast
 If someone came through two routes (for example, a past applicant who was later referred), make the offer first and sort out the credit afterwards from the ATS timestamps. Arguments about credit should never delay a hire.
 
+## Find referral paths in a target team
+
+For a specific feeder company, map the team (`target-team-map`) and list real overlaps with your colleagues' connections. A weak or unknown connection isn't a referral path. People who just moved from a team you're interested in are often the best people to ask for introductions (`alumni-boomerang-tracker`).
+
 ## Tools that help here
 
 - **Internal mobility:** your ATS's internal job board (Ashby, Greenhouse, Lever, Workday), Gloat, Fuel50, or a simple internal careers page.

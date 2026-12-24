@@ -91,6 +91,12 @@ At any volume, protect your sending reputation:
 - watch open and bounce rates as a health check;
 - never buy lists or email people who've opted out.
 
+## Clear the list before anything goes out
+
+Check every outreach list before a sequence starts: right person, still at the company (and when you checked), allowed to contact, not already in a process or owned by a colleague, no duplicates, a contact route that's been checked, and a real detail for each first message. Agree a pass line for each check first. The weakest check decides the whole list (go, fix or no-go); don't average a failure away. Template: `templates/outreach-list-check.md`; skill: `skills/outreach-list-clearance/`.
+
+For follow-ups, agree the stop rules before the sequence starts (any reply, opt-out or bounce; no genuinely new fact for the next touch; the last touch), and use a shorter, relationship-led version for warm people (`follow-up-sequencer`).
+
 ## Tools that help here
 
 - **Sequencing:** Gem, Ashby, Lever Nurture, Greenhouse CRM; for email at volume, tools such as Instantly, Apollo or Outreach.

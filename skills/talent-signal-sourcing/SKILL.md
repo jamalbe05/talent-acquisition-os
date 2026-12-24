@@ -14,6 +14,7 @@ Inputs: the role brief, and optionally three to five strong profiles (described 
 3. **Engagement:** the most respected voices in this field, and what a thoughtful practitioner's engagement with their work looks like, as opposed to a casual follower's.
 4. **Expert recognition:** specific awards and their judges, conference speaker rosters, newsletters and publications, podcasts, open-source projects and competitions.
 5. For each idea: the concrete source, how strong a signal it is, how to get the list of names, and how hard that would be to automate.
+6. **Learn from the recruiter's picks.** If the recruiter marks people found from earlier ideas as "more like this" or "less like this", with a reason, turn each into a written rule and say how the next ideas change because of it. Show the rules so the recruiter can correct them.
 </mode>
 
 <mode name="enrichment">

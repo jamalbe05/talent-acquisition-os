@@ -142,6 +142,8 @@ Then offer three lanes of candidates side by side: same-industry, strong people 
 - **Disqualifiers ("screen out if"):** the few things that end a process whatever else is true. Base them on the job, never on gaps in a career, age, background or anything unrelated to the work.
 - **Open questions:** what the intake didn't settle. Where anything is missing, write a clear placeholder (for example `[ASK: pay range]`) rather than guessing.
 
+**Say where each must-have can be checked.** Mark each one as a **search filter** (a tool can filter on it), something to **read in the profile** (a person has to judge it from their history), or something you can **only find out by asking**. Sourcing tools quietly drop anything they can't filter on, so this shows what every search will miss, and which must-haves the screen and interviews have to test.
+
 ## Step 4: Build the search language
 
 - **One-line summary of the role:** level, function, main skill, sector and location. Plain enough to paste into any search tool.

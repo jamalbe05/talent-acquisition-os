@@ -114,6 +114,12 @@ Keep candidate names, contact details and CVs out of general-purpose AI tools. U
 - **Research one person's public work:** "Here is a candidate's public work [paste a talk abstract, README or article]. What's the most impressive specific thing they built or solved, and why is it relevant to this role [one-line brief]? Maximum 50 words."
 - **Sourcing ideas:** "List specific places to find strong [role] people: awards and their judges, conference speaker lists, podcasts, newsletters, communities and open-source projects. For each: the source, how strong a signal it is, and how hard it would be to collect the names automatically."
 
+## Map a target team
+
+When a feeder company matters, map the team: the leader, the people doing the work, reporting lines marked as stated or inferred, and real referral paths through your colleagues. Every name needs a link and evidence they work there now. Skill: `skills/target-team-map/`.
+
+Before searching, check the role brief for which must-haves a search tool can filter on. The rest will be missing from every result list and has to be screened (module 06).
+
 ## Tools that help here
 
 - **Search:** LinkedIn Recruiter, Sales Navigator, Google, GitHub, SeekOut, Juicebox, Gem.

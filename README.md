@@ -47,10 +47,11 @@ See [HOW-TO-USE-WITH-ANY-AI.md](HOW-TO-USE-WITH-ANY-AI.md) for Claude, ChatGPT/C
 | **Assess** | `13-evidence-screening-and-ranking` · `14-candidate-integrity-and-fraud` · `15-screening-calls` · `16-structured-interviews-and-assessments` · `17-interviewer-training-and-calibration` · `18-debrief-and-decision` | Can they do the job, and how do we know? |
 | **Hire** | `19-outreach-and-engagement` · `20-candidate-experience` · `21-offer-and-close` | How do we reach them, treat them well, and get a yes? |
 | **Grow and govern** | `22-onboarding-and-first-90-days` · `23-quality-of-hire-and-ta-metrics` · `24-retention-and-career-growth` · `25-ai-governance-and-compliance` · `26-ta-team-operating-rhythm` | Did the hire work, is the process fair, and is the TA team set up to keep doing this? |
+| **Extra** | `28-agency-and-business-development` · `29-job-search-for-recruiters` | How does an agency find clients who need help now, and how does a recruiter run their own job search on evidence? |
 
 Also in the repo:
-- [`skills/`](skills/README.md): 48 Claude skills, one per job (for example `intake-to-role-brief`, `evidence-screener`, `debrief-decision-memo`).
-- [`templates/`](templates/README.md): 48 templates: intake guide, role brief, scorecard, interviewer brief, rejection messages, offer check, quality-of-hire tracker and more.
+- [`skills/`](skills/README.md): 63 Claude skills, one per job (for example `intake-to-role-brief`, `evidence-screener`, `debrief-decision-memo`).
+- [`templates/`](templates/README.md): 53 templates: intake guide, role brief, scorecard, interviewer brief, rejection messages, offer check, quality-of-hire tracker and more.
 - [`EVIDENCE-RULES.md`](EVIDENCE-RULES.md): how to grade a CV line 0 to 3, one evidence record per candidate, and twelve habits that make every skill more reliable.
 - [`case-studies/`](case-studies/financial-services-gtm-recruiter-search/README.md): a worked example from a real search, with every identifying detail removed.
 
@@ -67,7 +68,7 @@ Also in the repo:
 
 ## Who this is for
 
-Heads of Talent, TA managers, recruiters and founders who do their own hiring. It's written for in-house teams, but agency recruiters will find most of it useful too, especially the intake, calibration and evidence modules.
+Heads of Talent, TA managers, recruiters and founders who do their own hiring. It's written for in-house teams, but agency recruiters will find most of it useful too, especially the intake, calibration and evidence modules, and module 28 covers agency business development.
 
 ## About me
 

@@ -30,7 +30,9 @@ Read whatever the user gives you: workshop notes or a transcript, existing value
 
 4. **If they hire in more than one country**, list standards that stay the same everywhere (intake and sign-off, evidence-based requirements, scorecards, approvals, data handling, metric definitions, handoffs) and local adjustments (language, employment law, right to work, pay disclosure, sourcing, interview norms). Use the format: standard · local adjustment · market · owner · record · review date. Note that local employment rules need qualified legal advice.
 
-5. **Check your draft:** Is every answer traceable to the inputs or marked `[ASK]`? Are the suggested dimensions clearly labelled as suggestions? Are all disqualifiers about the work?
+5. **Write the screening definitions down before anyone screens.** For the dimensions and must-haves, define in plain words what counts as meets, partial, gap and unknown; how strong a CV line must be to count as evidence (`EVIDENCE-RULES.md`); and what happens when no evidence is found (unknown becomes a question, never a no). Suggest testing these definitions on five to ten past candidates whose outcomes are known before they're used on live searches, and changing the wording wherever the definitions and the known outcomes disagree.
+
+6. **Check your draft:** Is every answer traceable to the inputs or marked `[ASK]`? Are the suggested dimensions clearly labelled as suggestions? Are all disqualifiers about the work?
 </instructions>
 
 <output_format>

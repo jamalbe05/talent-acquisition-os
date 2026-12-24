@@ -22,8 +22,9 @@ Ask for or read:
 3. **Supply by month:** recruiter FTE, with new recruiters counted at reduced capacity during ramp. Reduce supply for process drag if the user reports slow feedback, many stakeholders or low conversion.
 4. **Compare:** shortfall in FTE per month, the peak shortfall and when it happens, and when hires realistically land if nothing changes.
 5. **Agency exposure:** for the shortfall, agency fee × salary benchmark × hires not covered, by tier.
-6. **Options:** hire recruiters (with ramp), contractors for specific months or tiers, agencies only for specific hard or confidential roles, or move plan dates. Show the cost of each.
-7. Recommend updating the model monthly with actuals.
+6. **Assign searches with a written rule** (if the user wants an allocation): give each search its complexity-weighted load, give each recruiter their current load and the role families they've hired for, and assign in order of business priority to the recruiter with the best fit who has room. Show the rule and the resulting table, so anyone can see why each search went where it did. The TA lead can override; record the reason.
+7. **Options:** hire recruiters (with ramp), contractors for specific months or tiers, agencies only for specific hard or confidential roles, or move plan dates. Show the cost of each.
+8. Recommend updating the model monthly with actuals.
 </instructions>
 
 <output_format>

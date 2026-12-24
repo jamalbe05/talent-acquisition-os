@@ -1,6 +1,8 @@
 # Changelog
 
 ## v1.5 · 24 December 2026
+Evidence rules, and skills adapted from Clay's public skills library for talent acquisition (credit in `THIRD-PARTY-NOTICES.md`). All new material is untested in live searches; please share results.
+
 - New: `EVIDENCE-RULES.md`. Grade every CV line 0 to 3 for what it shows the person did, a swap test, "copying the job ad's words earns nothing either way", AI search for finding people rather than ranking them, one evidence record per candidate across stages, and twelve habits shared by the skills. Several are adapted from Clay's MIT-licensed skills library; credit and licence in `THIRD-PARTY-NOTICES.md`.
 - `evidence-screener`, evidence card and module 13: line levels, the swap test, "we" lines, and comparing AI match scores with the evidence instead of using them.
 - Intake (06), role brief, role context file, `intake-to-role-brief`, `talent-context-pack` and `search-string-builder`: plain descriptions of the result for each must-have, and a level 3 example.
@@ -10,6 +12,11 @@
 - Talent pools (11), pool tracker and `talent-pool-rediscovery`: fit, warmth and timing scored separately; lanes P1 to P5; revisit window, cooldown and a check of whether stored facts have changed.
 - Outreach (19) and `first-touch-writer`: evidence card, remove-the-signal and swap tests, a writing check for AI patterns, and three results (ready for review, needs rewrite, research needed).
 - New skill `search-kill-or-keep` and template `search-kill-or-keep.md`: pass or fail lines agreed at kickoff and one weekly verdict per search. Linked from modules 08 and 26.
+- New modules: `28-agency-and-business-development` (target client profile, dated hiring signals, ranking accounts, why-now briefs, warm accounts first, campaign lines) and `29-job-search-for-recruiters` (evidence bank, reading a posting as a brief, application packs, follow-up and a log).
+- 15 new skills: `talent-supply-sizing`, `alumni-boomerang-tracker`, `target-team-map`, `applicant-router`, `talent-competitor-radar`, `employer-brand-engagement`, `recruiting-event-engine`, `outreach-list-clearance`, `call-prep-brief`, `new-hire-health-radar`, `recruiter-alerts`, `workflow-handover-check`, `hiring-signal-account-ranker`, `client-why-now-brief`, `job-application-pack`.
+- 5 new templates: talent supply estimate, applicant routing rules, outreach list check, call prep brief, account signal ranking.
+- Upgraded skills: `intake-to-role-brief` and `search-string-builder` (where each must-have can be checked: search filter, read in the profile, or only by asking), `hiring-manager-calibration` and `talent-signal-sourcing` (likes and dislikes become written rules), `hiring-sprint-planner` (start from a plan that worked), `feeder-company-mapper` (fit and timing kept separate; hiring compared with company size; events dated by when they happened), `likely-to-move-score` (signals fade; check the current job first), `public-work-finder` (order by strength of public evidence), `candidate-integrity-check` (duplicates; several current roles aren't a flag), `debrief-decision-memo` (every sentence points to a quote), `demand-to-roles-mapper` (dated events), `recruiter-capacity-planner` (assignment by a written rule), `company-hiring-bar-setup` (screening definitions tested on known candidates), `candidate-pitch-writer` (one line for one person), `follow-up-sequencer` (warm version, stop rules agreed in advance, results by touch), `ai-tool-pilot-plan` (test on known answers before go-live).
+- Modules 01, 02, 04, 06, 09, 10, 11, 12, 13, 15, 19, 22, 25, 26 and 27 link the new skills.
 
 ## v1.4 · 23 December 2026
 - Market mapping (09): a new company group, brand-new companies found through public company registers. Market map template updated.

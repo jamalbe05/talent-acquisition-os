@@ -113,6 +113,12 @@ This turns a subjective argument ("send me better candidates") into a visible de
 
 For every search, write down: the sources used, how many people came from each, the filters applied and how many each removed, the coverage estimate, what it cost, and the version of the requirements it was run against. Every number in your shortlist should be traceable back to how it was found.
 
+## Size the market honestly
+
+A search tool's result count isn't a market size. Split the market into slices (title family, location, seniority, company group), record each slice's count with the exact filters and date, read a sample of 20 results to see how many really do the work, remove overlaps and people you can't approach, and say how many you can actually name today. Then work through your own reply and pass rates to the hires that supply can produce, and tell the hiring manager whether it's enough, tight or not enough. Template: `templates/talent-supply-estimate.md`; skill: `skills/talent-supply-sizing/`.
+
+When you tier companies, keep **fit** (how close the work is) and **timing** (dated signals) separate, compare a company's hiring with its own size and usual level, and date each signal by when it happened, not when you found it (`feeder-company-mapper`).
+
 ## Tools that help here
 
 - **Company data:** ZoomInfo, Apollo, Crunchbase, PitchBook, LinkedIn Sales Navigator; PredictLeads for similar companies, funding, job openings and news; Clay to combine sources.

@@ -103,6 +103,10 @@ Before buying or switching on any AI tool that touches candidates:
 
 AI tools change every few months. A rule reviewed every quarter is better than a rule nobody wrote down. Review the policy, the tools in use, override rates, fairness checks and candidate feedback each quarter.
 
+## Test an AI tool on known answers before it goes live
+
+Before an AI screening or matching tool touches live candidates, write down what its outputs mean and what happens when it finds no evidence. Run it on 20 or more past candidates whose correct result people already agreed, and set the agreement you need (for example 8 in 10) before the test. Set the day-30 pass or fail lines before the trial starts (`ai-tool-pilot-plan`). Remember that most AI matching measures word similarity, not ability (`EVIDENCE-RULES.md`).
+
 ## Tools that help here
 
 - **Bias audits:** independent auditors who specialise in hiring tools; your vendor's audit reports (read them critically).

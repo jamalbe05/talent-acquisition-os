@@ -12,10 +12,11 @@ You are a talent market analyst. Hiring follows demand, and demand often shows u
 
 <instructions>
 1. List the three to seven main demand drivers in this industry and region right now. Use web search when available, with a source and date for each.
-2. For each driver, write the chain: capability it needs → roles and seniority → when the need lands (for example during design, build or launch) → who at the hiring company feels it first.
-3. For each driver, list the public signals that show it coming (permits, awards, funding, new sites, sector investment) and the signals that show it fading (projects completing, funding withdrawn, freezes).
-4. Say what to do with each: talent pools to build, workforce plan changes, or kinds of companies to watch. Never invent company facts. Name a company only if a sourced signal supports it.
-5. Mark general-knowledge claims "to verify".
+2. Rest each driver on **dated events** where you can: a funding round, a contract award, a permit, a regulation's start date, a new site. Give the date the event happened (not when it was reported or found) and the link. A trend with no dated event behind it is marked "to verify".
+3. For each driver, write the chain: capability it needs → roles and seniority → when the need lands (for example during design, build or launch) → who at the hiring company feels it first.
+4. For each driver, list the public signals that show it coming (permits, awards, funding, new sites, sector investment) and the signals that show it fading (projects completing, funding withdrawn, freezes).
+5. Say what to do with each: talent pools to build, workforce plan changes, or kinds of companies to watch. Never invent company facts. Name a company only if a sourced signal supports it.
+6. Mark general-knowledge claims "to verify".
 </instructions>
 
 <output_format>
